@@ -1,0 +1,24 @@
+{
+  "dataset_dir": "C:\\Users\\AWESOME\\Downloads\\project 1_CV\\dataset\\raw",
+  "annotation_format": "yolo_txt",
+  "image_file_count": 3216,
+  "readable_image_count": 3216,
+  "image_error_count": 0,
+  "class_count_from_names": 52,
+  "bbox_count": 8334,
+  "bbox_image_coverage": 0.992226368159204,
+  "unlabeled_image_count": 0,
+  "orphan_label_count": 0,
+  "invalid_bbox_count": 29,
+  "tiny_bbox_count": 13,
+  "md5_duplicate_groups": 0,
+  "phash_near_duplicate_groups": 521,
+  "cross_split_duplicate_groups": 234,
+  "imbalance_ratio": 343.3333333333333,
+  "conclusions": [
+    "- **YOLO:** tìm thấy 8,334 bbox trên 3,191 ảnh (độ phủ ảnh 99.2%); bbox có thể chuyển sang định dạng YOLO chuẩn hóa từ tọa độ pixel. Bbox lỗi: 29; bbox rất nhỏ: 13. Cần sửa/loại bbox lỗi trước huấn luyện.",
+    "- **CNN classification:** có thể crop biển báo từ bbox để tạo tập phân loại (8,334 crop tiềm năng). 29 lớp có dưới 100 ảnh và 13 lớp có dưới 30 ảnh; cân nhắc augmentation có kiểm soát hoặc class weighting.",
+    "- **HOG+SVC:** cạnh bbox nhỏ nhất khoảng 5.0px; resize crop về 64×64 grayscale là cấu hình khởi đầu hợp lý; crop quá nhỏ cần kiểm tra chất lượng trước khi phóng to. 13 lớp có ít hơn 30 ảnh. HOG+SVC chỉ phân loại crop; để phát hiện trên ảnh gốc cần thêm sliding window hoặc selective search.",
+    "- **Chia dữ liệu:** dùng train/val/test theo stratified split trên class khi phù hợp; gom ảnh trùng MD5 và gần trùng pHash vào cùng một split trước khi chia để giảm leakage. Không dùng test để chọn mô hình/siêu tham số."
+  ]
+}
