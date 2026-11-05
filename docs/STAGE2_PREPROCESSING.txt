@@ -1,0 +1,120 @@
+QUY TRÌNH TIỀN XỬ LÝ DATASET — GIAI ĐOẠN 2
+==========================================
+
+Mục tiêu
+--------
+Tạo hai bộ dữ liệu dùng chung một cách chia train/validation/test:
+1. Detection YOLO: ảnh gốc và bbox YOLO đã chuẩn hóa.
+2. Classification: crop từng biển báo cho HOG+SVC và CNN.
+
+Pipeline giữ ảnh nền, sửa bbox vượt biên và chia theo nhóm frame gần nhau thay
+vì chia từng ảnh độc lập. Cách này giảm khả năng các frame gần như giống nhau
+xuất hiện đồng thời trong train và test, làm kết quả đánh giá quá lạc quan.
+
+Cấu trúc script
+---------------
+stage2/config.py
+    Tập trung đường dẫn, seed, ngưỡng pHash/temporal, tỉ lệ split, kích thước
+    crop và tham số augmentation. Có thể đổi RAW_DIR qua biến môi trường
+    TRAFFIC_SIGN_RAW_DIR; mặc định là dataset/raw trong project.
+
+01_clean_and_group.py
+    Đọc CSV Stage 1 nhưng chỉ lấy basename của image_path; ghép lại với
+    dataset/raw/images để không phụ thuộc đường dẫn của máy tạo CSV.
+    Bbox được clip vào kích thước ảnh thực tế. Bbox rỗng sau khi clip bị loại;
+    bbox nhỏ vẫn giữ cho detection và được đánh dấu is_tiny để bỏ qua trong
+    classification. pHash và số thứ tự tên file được dùng để tạo group_id.
+
+02_split.py
+    Gán mỗi ảnh vào một nhóm, chọn lớp có tần suất bbox toàn cục thấp nhất
+    làm nhãn phân tầng; ảnh không có bbox được gán nhãn background. Thử nhiều
+    seed với StratifiedGroupKFold, ưu tiên giảm lớp vắng mặt ở train, rồi
+    val/test; tiếp theo cân bằng tỉ lệ và phân bố lớp. split_original chỉ được
+    giữ để đối chiếu.
+
+03_build_detection.py
+    Sao chép ảnh gốc, ghi một file TXT cho mỗi ảnh (kể cả file rỗng cho ảnh
+    nền), chuẩn hóa tọa độ YOLO theo kích thước ảnh và tạo data.yaml/hyp YAML.
+    Không resize offline để giữ thông tin pixel; imgsz 960 và thử nghiệm 1280
+    được đề xuất do bbox nhỏ.
+
+04_build_classification.py
+    Bỏ bbox is_tiny và crop có padding. Crop vuông bằng replicate border, sau
+    đó resize 64/128 px. Thư mục class chỉ dùng class_id vì tên lớp có thể chứa
+    ký tự không hợp lệ trên Windows. HOG 64x64 được lưu thành mảng NumPy; có
+    thể bật --hsv_hist để ghép thêm histogram màu.
+
+05_augment_classification.py
+    Chỉ augment các crop train gốc sau khi đã chia. Không lật ngang/dọc để
+    tránh đảo ngược ý nghĩa biển báo. Số crop sinh thêm được giới hạn bởi mục
+    tiêu mỗi lớp và hệ số tăng tối đa. Validation/test không được augment.
+
+06_ablation_preprocess.py
+    So sánh ảnh gốc, CLAHE kênh L, Gaussian blur, histogram equalization và
+    CLAHE+blur trên validation với HOG+LinearSVC. Đây là thí nghiệm tham khảo;
+    không tự động thay đổi ảnh trong pipeline chính, tránh chọn xử lý theo test.
+
+07_report.py
+    Tạo class_mapping.csv và báo cáo tổng kết, bao gồm lớp hiếm, lớp vắng mặt,
+    bbox được sửa/loại, thống kê split, augmentation và kết quả ablation.
+
+run_all.py
+    Chạy các bước trên theo đúng thứ tự và assert group, bbox, label, crop,
+    tọa độ YOLO và việc không augment validation/test.
+
+Cách chạy
+---------
+Từ thư mục gốc project:
+
+    python stage2/run_all.py
+
+Ghi đè artifact Stage 2:
+
+    python stage2/run_all.py --force
+
+Ghép histogram HSV vào vector HOG:
+
+    python stage2/run_all.py --hsv_hist
+
+Bỏ qua ablation nếu cần chạy nhanh:
+
+    python stage2/run_all.py --skip-ablation
+
+Mỗi script cũng có thể chạy độc lập bằng python stage2/<tên_script>.py.
+Nếu RAW_DIR không ở vị trí mặc định, đặt TRAFFIC_SIGN_RAW_DIR trước khi chạy.
+Log UTF-8 nằm trong dataset/processed/logs/.
+
+Giải thích các quyết định
+-------------------------
+- Không tin đường dẫn tuyệt đối trong CSV Stage 1: basename được dùng để ghép
+  vào thư mục raw hiện tại, tránh lỗi khi chuyển máy.
+- Không bỏ ảnh nền: YOLO cần cả mẫu không có biển báo để học background.
+- Bbox được clip thay vì bỏ ngay: giữ phần bbox còn nằm trong ảnh và ghi lại
+  trước/sau cùng mức vượt biên để có thể kiểm tra thủ công.
+- Bbox nhỏ chỉ loại khỏi classification: với detection chúng vẫn có thể mang
+  thông tin huấn luyện, nên được giữ và đánh dấu riêng.
+- Chia theo group frame: tránh leakage theo thời gian/khung hình. Split gốc
+  chỉ dùng để đo mức leakage trước khi chia lại, không dùng để huấn luyện.
+- Crop classification có padding và replicate border: tránh cắt sát biển báo
+  và tạo hình vuông mà không thêm vùng nền đen không tự nhiên.
+- Không augment trước khi split và không flip: tránh leakage và đổi ý nghĩa
+  biển báo trái/phải.
+- Ablation chỉ dùng validation: kết quả giúp chọn tiền xử lý mà không dùng
+  test set trong quá trình chọn mô hình.
+- HOG+SVC là classifier trên crop, không tự phát hiện vị trí; muốn detect từ
+  ảnh gốc cần thêm sliding window/selective search hoặc dùng YOLO.
+
+Sản phẩm chính
+--------------
+dataset/processed/
+    annotations_fixed.csv, bbox_fixes.csv, image_groups.csv, split_manifest.csv
+    cleaning_report.md, split_report.md, class_mapping.csv
+    detection/{images,labels}/{train,val,test}, data.yaml, hyp config, preview
+    classification/{64,128}/{train,val,test}/{class_id}, classification_manifest.csv
+    classification_aug/{64,128}/train/{class_id}, augmentation manifests
+    classification/64/X_{train,val,test}.npy, y_{train,val,test}.npy
+    ablation_results.csv, preprocessing_report.md, logs/
+
+Cần đọc lại bbox_fixes.csv và danh sách cảnh báo trước khi dùng dataset để
+huấn luyện. Đặc biệt, bbox 0248.jpg vượt cạnh phải ảnh xấp xỉ 18 px theo CSV
+Stage 1 và cần được xem lại trên ảnh gốc.

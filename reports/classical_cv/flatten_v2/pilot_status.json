@@ -1,0 +1,10 @@
+{
+  "completed": true,
+  "errors": 0,
+  "started_at": "2026-11-05T16:38:56+07:00",
+  "finished_at": "2026-11-05T16:46:26+07:00",
+  "images_processed": {
+    "train": 100,
+    "val": 30
+  }
+}

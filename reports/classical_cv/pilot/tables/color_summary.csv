@@ -1,0 +1,2 @@
+﻿train_images,train_crops,color_thresholds,conflicting_classes
+70,151,"{""red"": {""h_ranges"": [[1, 18], [163, 179]], ""s_min"": 48, ""v_min"": 61, ""sampled_pixels"": 142690}, ""blue"": {""h_ranges"": [[101, 132]], ""s_min"": 49, ""v_min"": 69, ""sampled_pixels"": 67743}, ""yellow"": {""h_ranges"": [[10, 41]], ""s_min"": 47, ""v_min"": 53, ""sampled_pixels"": 75591}}",

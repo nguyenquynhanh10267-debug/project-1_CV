@@ -1,0 +1,39 @@
+{
+  "started_at": "2026-11-04T17:00:23.954+07:00",
+  "finished_at": "2026-11-04T17:12:05.366+07:00",
+  "duration_seconds": 701.412,
+  "max_images": 100,
+  "final_test_run": false,
+  "test_accessed": false,
+  "sampled_split_images": {
+    "train": 70,
+    "val": 30
+  },
+  "proposal_rows": {
+    "train": 4614,
+    "val": 1810
+  },
+  "hog_rows": {
+    "train": 151,
+    "train_aug": 327,
+    "val": 71
+  },
+  "coordinate_scale_checks": [
+    {
+      "filename": "2424.jpg",
+      "original_width": 1920,
+      "original_height": 1080,
+      "processing_scale": 0.5,
+      "n_candidates": 30,
+      "coordinates_in_original_space": true
+    },
+    {
+      "filename": "0003.jpg",
+      "original_width": 960,
+      "original_height": 540,
+      "processing_scale": 1.0,
+      "n_candidates": 135,
+      "coordinates_in_original_space": true
+    }
+  ]
+}

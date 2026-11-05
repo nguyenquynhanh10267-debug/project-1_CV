@@ -1,0 +1,53 @@
+﻿class_id,train_crops,val_crops,train_missing_files,val_missing_files,train_unreadable_files,val_unreadable_files,name_vi,name_en
+0,224,33,0,0,0,0,Đường người đi bộ cắt ngang,Pedestrian Crossing
+1,14,4,0,0,0,0,Đường giao nhau (ngã ba bên phải),Equal-level Intersection
+2,293,32,0,0,0,0,Cấm đi ngược chiều,No Entry
+3,288,35,0,0,0,0,Phải đi vòng sang bên phải,Right Turn Only
+4,12,9,0,0,0,0,Giao nhau với đường đồng cấp,Intersection
+5,190,37,0,0,0,0,Giao nhau với đường không ưu tiên,Intersection with a non-priority road
+6,157,12,0,0,0,0,Chỗ ngoặt nguy hiểm vòng bên trái,Danger zone on the left
+7,186,23,0,0,0,0,Cấm rẽ trái,No Left Turn
+8,185,18,0,0,0,0,Bến xe buýt,Bus Stop
+9,39,2,0,0,0,0,Nơi giao nhau chạy theo vòng xuyến,Roundabout
+10,797,120,0,0,0,0,Cấm dừng và đỗ xe,No Stopping and No Parking
+11,18,3,0,0,0,0,Chỗ quay xe,U-Turn Allowed
+12,236,25,0,0,0,0,Biển gộp làn đường theo phương tiện,Lane Allocation
+13,214,89,0,0,0,0,Đi chậm,Slow Down
+14,11,10,0,0,0,0,Cấm xe tải,No Trucks Allowed
+15,20,8,0,0,0,0,Đường bị thu hẹp về phía phải,Narrow Road on the Right
+16,61,3,0,0,0,0,Giới hạn chiều cao,Height Limit
+17,102,3,0,0,0,0,Cấm quay đầu,No U-Turn
+18,148,34,0,0,0,0,Cấm ô tô khách và ô tô tải,No Passenger Cars and Trucks
+19,25,3,0,0,0,0,Cấm rẽ phải và quay đầu,No U-Turn and No Right Turn
+20,50,1,0,0,0,0,Cấm ô tô,No Cars Allowed
+21,9,2,0,0,0,0,Đường bị thu hẹp về phía trái,Narrow Road on the Left
+22,52,22,0,0,0,0,Gồ giảm tốc phía trước,Uneven Road
+23,357,51,0,0,0,0,Cấm xe hai và ba bánh,No Two or Three-wheeled Vehicles
+24,21,12,0,0,0,0,Kiểm tra,Customs Checkpoint
+25,17,7,0,0,0,0,Chỉ dành cho xe máy*,Motorcycles Only
+26,63,9,0,0,0,0,Chướng ngoại vật phía trước,Obstacle on the Road
+27,36,0,0,0,0,0,Trẻ em,Children Present
+28,26,1,0,0,0,0,Xe tải và xe công*,Trucks and Containers
+29,45,0,0,0,0,0,Cấm mô tô và xe máy,No Motorcycles Allowed
+30,80,50,0,0,0,0,Chỉ dành cho xe tải*,Trucks Only
+31,16,3,0,0,0,0,Đường có camera giám sát,Road with Surveillance Camera
+32,124,43,0,0,0,0,Cấm rẽ phải,No Right Turn
+33,19,0,0,0,0,0,"Nhiều chỗ ngoặt nguy hiểm liên tiếp, chỗ đầu tiên sang phải",Double curve first to right
+34,63,8,0,0,0,0,Cấm xe sơ-mi rơ-moóc,No Containers Allowed
+35,83,3,0,0,0,0,Cấm rẽ trái và phải,No Left or Right Turn
+36,27,40,0,0,0,0,Cấm đi thẳng và rẽ phải,No Straight and Right Turn
+37,26,13,0,0,0,0,Đường giao nhau (ngã ba bên trái),Intersection with T-Junction
+38,169,14,0,0,0,0,Giới hạn tốc độ (50km/h),Speed limit (50km/h)
+39,303,23,0,0,0,0,Giới hạn tốc độ (60km/h),Speed limit (60km/h)
+40,129,7,0,0,0,0,Giới hạn tốc độ (80km/h),Speed limit (80km/h)
+41,191,40,0,0,0,0,Giới hạn tốc độ (40km/h),Speed limit (40km/h)
+42,17,0,0,0,0,0,Các xe chỉ được rẽ trái,Left Turn
+43,24,1,0,0,0,0,Chiều cao tĩnh không thực tế,Low Clearance
+44,3,0,0,0,0,0,Nguy hiểm khác,Other Danger
+45,152,25,0,0,0,0,Đường một chiều,One-way street
+46,300,58,0,0,0,0,Cấm đỗ xe,No Parking
+47,10,6,0,0,0,0,Cấm ô tô quay đầu xe (được rẽ trái),No U-Turn for Cars
+48,41,0,0,0,0,0,Giao nhau với đường sắt có rào chắn,Level Crossing with Barriers
+49,150,53,0,0,0,0,Cấm rẽ trái và quay đầu xe,No U-Turn and No Left Turn
+50,75,10,0,0,0,0,Chỗ ngoặt nguy hiểm vòng bên phải,Danger zone on the right
+51,5,0,0,0,0,0,Chú ý chướng ngại vật – vòng tránh sang bên phải,Warning: Obstacle ahead – pass on the right

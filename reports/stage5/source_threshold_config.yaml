@@ -1,0 +1,43 @@
+source_split: train
+source_images: 70
+generated_at: '2026-11-04 17:18:03'
+thresholds:
+  red:
+    h_ranges:
+    - - 1
+      - 18
+    - - 163
+      - 179
+    s_min: 48
+    v_min: 61
+    sampled_pixels: 142690
+  blue:
+    h_ranges:
+    - - 101
+      - 132
+    s_min: 49
+    v_min: 69
+    sampled_pixels: 67743
+  yellow:
+    h_ranges:
+    - - 10
+      - 41
+    s_min: 47
+    v_min: 53
+    sampled_pixels: 75591
+notes_vi: Ngưỡng khởi tạo ước lượng từ phân vị pixel HSV trên crop train; chỉ lựa
+  chọn cấu hình trên val.
+adaptive_brightness:
+  dark:
+    max_mean_brightness: 80
+    s_min_delta: -10
+    v_min_delta: -15
+  normal:
+    min_mean_brightness: 80
+    max_mean_brightness: 150
+    s_min_delta: 0
+    v_min_delta: 0
+  bright:
+    min_mean_brightness: 150
+    s_min_delta: 5
+    v_min_delta: 10

@@ -729,3 +729,21 @@ Future improvements:
 **Domain:** Computer Vision / Machine Learning / Deep Learning
 
 **Status:** Under Development
+<!-- migrated-project-layout -->
+
+## Repository layout
+
+- `configs/`: repository paths and classical computer-vision settings.
+- `data/raw/vietnam_traffic_sign/`: immutable source dataset.
+- `data/interim/`: reproducible audit and classical-CV intermediate results.
+- `data/processed/`: detection, classification, metadata, and flattened features.
+- `models/`: inference-time configuration and model artifacts.
+- `reports/`: audit, preprocessing, and classical-CV reports.
+- `src/traffic_sign/`: importable project package.
+- `scripts/maintenance/`: safe project maintenance utilities.
+- `archive/`: legacy stage scripts retained for reference.
+- `logs/`: local execution and migration logs.
+
+Install the package in editable mode with `pip install -e .` after the importable
+modules have been migrated from `archive/` into `src/traffic_sign/`.
+

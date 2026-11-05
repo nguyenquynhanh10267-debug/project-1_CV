@@ -1,0 +1,20 @@
+{
+  "finished_at": "2026-11-05T17:12:30+07:00",
+  "images": 30,
+  "seed": 42,
+  "repeats_per_method": 2,
+  "total_inference": {
+    "stage": "Total inference",
+    "sequential_average_seconds": 1.2811472332958753,
+    "sequential_median_seconds": 0.9320838997373357,
+    "sequential_total_seconds": 38.43441699887626,
+    "batch_average_seconds": 0.126533666648902,
+    "batch_median_seconds": 0.09556102502392605,
+    "batch_total_seconds": 3.79600999946706,
+    "speedup": 10.124951463318656
+  },
+  "prediction_mismatches": 0,
+  "max_absolute_score_difference": 0.0,
+  "candidate_count_matches_old_pilot": true,
+  "test_accessed": false
+}

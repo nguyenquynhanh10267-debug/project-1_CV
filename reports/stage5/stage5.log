@@ -1,0 +1,4 @@
+2026-11-05 17:44:54,940 | INFO | HSV: chọn cấu hình tích lũy hue_plus_2 (recall=0.4722, precision=0.0400, proposals=42.90/ảnh)
+2026-11-05 17:44:59,063 | INFO | Morphology: chọn cấu hình tích lũy hue_plus_2+morph_close_only (recall=0.4785, precision=0.0399, proposals=42.70/ảnh)
+2026-11-05 17:45:02,493 | INFO | Geometry: chọn cấu hình tích lũy hue_plus_2+morph_close_only+geometry_max_side_half_frame (recall=0.4785, precision=0.0402, proposals=42.37/ảnh)
+2026-11-05 17:45:04,221 | INFO | NMS: chọn cấu hình tích lũy hue_plus_2+morph_close_only+geometry_max_side_half_frame (recall=0.4785, precision=0.0402, proposals=42.37/ảnh)

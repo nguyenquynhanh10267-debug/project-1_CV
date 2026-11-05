@@ -1,2 +1,11 @@
 dataset/raw/*
 output/stage1/samples_per_class/*
+# migrated-project-layout
+data/
+models/
+logs/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+

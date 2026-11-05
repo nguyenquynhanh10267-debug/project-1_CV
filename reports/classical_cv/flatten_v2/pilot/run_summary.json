@@ -1,0 +1,34 @@
+{
+  "mode": "pilot",
+  "started_at": "2026-11-05T16:38:56+07:00",
+  "finished_at": "2026-11-05T16:46:26+07:00",
+  "duration_seconds": 449.563,
+  "images_processed": {
+    "train": 100,
+    "val": 30
+  },
+  "images_selected": {
+    "train": 100,
+    "val": 30
+  },
+  "unique_images_processed": 130,
+  "classification_crops_processed": {
+    "train": 267,
+    "val": 92
+  },
+  "best_validation_config": {
+    "name": "rgb_32",
+    "size": 32,
+    "mode": "rgb",
+    "blur": false,
+    "clahe": false,
+    "scaler": false,
+    "pca": false,
+    "kernel": "rbf",
+    "background_class_id": 52,
+    "validation_macro_f1": 0.3200856262237336
+  },
+  "hsv_threshold_source": "models/classical_cv/pilot/hsv_thresholds.yaml",
+  "errors": 0,
+  "test_accessed": false
+}

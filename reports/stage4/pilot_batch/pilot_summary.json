@@ -1,0 +1,50 @@
+{
+  "mode": "stage4_batch_pilot",
+  "started_at": "2026-11-05T17:14:22+07:00",
+  "finished_at": "2026-11-05T17:14:27+07:00",
+  "seed": 42,
+  "images": {
+    "train": 100,
+    "val": 30
+  },
+  "classification_crops": {
+    "train": 267,
+    "val": 92
+  },
+  "candidate_metrics": {
+    "candidate_recall_macro_image": 0.4374915824915825,
+    "candidate_precision_macro_image": 0.03369444124370581,
+    "candidate_recall_micro": 0.41935483870967744,
+    "candidate_precision_micro": 0.030279503105590064,
+    "detection_precision_macro_image": 0.037082891841449674,
+    "detection_recall_macro_image": 0.22765993265993262,
+    "detection_f1_macro_image": 0.056645138286561814,
+    "detection_precision_micro": 0.033210332103321034,
+    "detection_recall_micro": 0.1935483870967742,
+    "average_proposals_per_image": 42.93333333333333,
+    "detection_f1_micro": 0.05669291338582678,
+    "accuracy": 0.3695652173913043,
+    "macro_precision": 0.3052145385478719,
+    "macro_recall": 0.3851851851851852,
+    "macro_f1": 0.3271986401398166,
+    "macro_f1_all_labels": 0.3200856262237336,
+    "weighted_f1": 0.31174315880198233,
+    "classes_evaluated": 45,
+    "samples": 92
+  },
+  "errors": {
+    "foreground_candidate_unmatched_annotation_unverified": 524,
+    "ground_truth_without_candidate": 54,
+    "matched_candidate_wrong_class": 17,
+    "matched_candidate_predicted_background": 4
+  },
+  "classification_classes_evaluated": 45,
+  "classification_accuracy": 0.3695652173913043,
+  "classification_macro_precision": 0.3052145385478719,
+  "classification_macro_recall": 0.3851851851851852,
+  "classification_macro_f1": 0.3271986401398166,
+  "classification_macro_f1_all_labels": 0.3200856262237336,
+  "classification_weighted_f1": 0.31174315880198233,
+  "test_accessed": false,
+  "model_changed": false
+}

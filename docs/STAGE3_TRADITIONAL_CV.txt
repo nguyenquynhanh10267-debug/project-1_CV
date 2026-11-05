@@ -1,0 +1,76 @@
+GIAI DOAN 3 — XU LY ANH TRUYEN THONG
+====================================
+
+Muc tieu
+--------
+Do mau HSV, hinh dang contour, kha nang de xuat vung bien bao va hieu qua
+descriptor HOG tren cac crop tu Stage 2. Cac ham xu ly anh dung chung nam
+trong stage3/cv_ops.py de cac giai doan sau co the tai su dung.
+
+Chay thu 100 anh (khong doc test)
+---------------------------------
+Tu thu muc goc project:
+
+    python stage3\run_all.py --max_images 100
+
+Gioi han 100 anh duoc chia thanh 70 anh train va 30 anh validation. Threshold
+HSV chi duoc uoc luong tu train; ablation chon tren validation. Chay thu nay
+khong nap anh, crop, annotation hay metadata test; cac dau ra test cu (neu co)
+duoc loai bo de tranh nham lan.
+
+Chay day du train/validation
+----------------------------
+
+    python stage3\run_all.py
+
+Chay danh gia cuoi cung tren test
+---------------------------------
+Chi chay sau khi da chot pipeline tren validation:
+
+    python stage3\run_all.py --final
+
+Moi script don le co the chay doc lap voi --max_images N, --force va --final.
+--export_negatives chi tao crop proposal unmatched tu train. Cac crop negative
+duoc danh dau can ra soat vi annotation unmatched co the la bien that chua duoc
+gan nhan.
+
+Cac buoc va dau ra
+------------------
+01_color_analysis.py:
+  Do histogram HSV, coverage/contrast mau trong bbox va vung nen lan can,
+  so sanh gia thuyet ho ma lop va luu thresholds.yaml.
+02_pipeline_demo.py:
+  Tao hinh minh hoa HSV, threshold, morphology, Canny, contour va candidate.
+03_shape_analysis.py:
+  Tinh circularity, so dinh, extent, solidity, aspect ratio tren crop train.
+04_candidate_detector.py:
+  Chay baseline HSV/RGB + blur/morphology/shape/Canny/CLAHE, chon cau hinh
+  tren validation va xuat proposal toa do pixel goc.
+05_hog_features.py:
+  Sweep HOG tren train/validation, xac nhan top cau hinh bang
+  StratifiedGroupKFold va xuat X/y cung manifest.
+06_report.py:
+  Tong hop metrics, ablation, han che va de xuat cho Stage 4.
+
+Thu muc ket qua
+---------------
+stage3\outputs\:
+  thresholds.yaml, bang CSV, hinh minh hoa, proposals_*.csv, log va
+  stage3_report.md.
+stage3\hog\:
+  X/y train, train_aug, val (va test chi neu co --final), manifest can hang,
+  hog_config_final.json.
+dataset\processed\classification\negatives_train\:
+  Hard-negative train chi duoc tao khi co --export_negatives.
+
+Nguyen tac danh gia
+-------------------
+- Moi box proposal va ground truth duoc so sanh tren toa do anh goc; anh lon
+  chi thu nho trong luc xu ly va box duoc quy doi nguoc.
+- Candidate recall la can tren gan dung cua detector phia sau: HOG/SVC khong
+  the phan loai mot bien bao neu proposal khong bao phu no.
+- Proposal khong khop annotation duoc dua vao fp_analysis/fp_review.csv de
+  con nguoi phan loai nguon nhieu. Bien that ngoai taxonomy khong nen tinh la
+  false positive sau khi da duoc xac nhan.
+- Pilot 100 anh chi kiem tra kha thi va phat hien loi pipeline; khong thay the
+  lan danh gia train/validation day du hoac test cuoi cung.

@@ -1,0 +1,105 @@
+{
+  "name": "hue_plus_2+morph_close_only+geometry_max_side_half_frame",
+  "stage": "cumulative",
+  "applied_experiments": [
+    "hue_plus_2",
+    "morph_close_only",
+    "geometry_max_side_half_frame"
+  ],
+  "thresholds": {
+    "red": {
+      "h_ranges": [
+        [
+          0,
+          20
+        ],
+        [
+          161,
+          179
+        ]
+      ],
+      "s_min": 48,
+      "v_min": 61,
+      "sampled_pixels": 142690
+    },
+    "blue": {
+      "h_ranges": [
+        [
+          99,
+          134
+        ]
+      ],
+      "s_min": 49,
+      "v_min": 69,
+      "sampled_pixels": 67743
+    },
+    "yellow": {
+      "h_ranges": [
+        [
+          8,
+          43
+        ]
+      ],
+      "s_min": 47,
+      "v_min": 53,
+      "sampled_pixels": 75591
+    }
+  },
+  "config": {
+    "morphology_mode": "close_only",
+    "kernel_size": 3,
+    "morphology_iterations": 1,
+    "min_side": 12,
+    "min_contour_area": 18.0,
+    "aspect_ratio_min": 0.5,
+    "aspect_ratio_max": 2.0,
+    "max_side_fraction": 0.5,
+    "nms_iou_threshold": 0.45
+  },
+  "metrics": {
+    "images": 30,
+    "ground_truth": 93,
+    "candidates": 1271,
+    "ground_truth_matched_pre_nms": 44,
+    "ground_truth_lost_after_nms": 1,
+    "micro_candidate_recall_iou50": 0.46236559139784944,
+    "micro_candidate_precision_iou50": 0.03383162863886703,
+    "macro_candidate_recall_iou50": 0.4784848484848485,
+    "macro_candidate_precision_iou50": 0.040165898885265755,
+    "macro_candidate_f1_iou50": 0.0692950694814409,
+    "proposals_per_image": 42.36666666666667,
+    "unmatched_proposals_for_review": 1228,
+    "average_generator_seconds_per_image": 0.014317106649590036,
+    "median_generator_seconds_per_image": 0.00907459994778037,
+    "ground_truth_size_lt16": 9,
+    "recall_size_lt16": 0.2222222222222222,
+    "ground_truth_size_16_32": 33,
+    "recall_size_16_32": 0.3939393939393939,
+    "ground_truth_size_32_64": 31,
+    "recall_size_32_64": 0.45161290322580644,
+    "ground_truth_size_ge64": 20,
+    "recall_size_ge64": 0.7,
+    "image_count_dark": 0,
+    "recall_dark_images": NaN,
+    "image_count_normal": 24,
+    "recall_normal_images": 0.5147727272727273,
+    "image_count_bright": 6,
+    "recall_bright_images": 0.3333333333333333,
+    "stage": "Geometry",
+    "experiment": "geometry_max_side_half_frame",
+    "changed_parameter": "{'max_side_fraction': 0.5}",
+    "hsv_thresholds": "{\"red\": {\"h_ranges\": [[0, 20], [161, 179]], \"s_min\": 48, \"v_min\": 61, \"sampled_pixels\": 142690}, \"blue\": {\"h_ranges\": [[99, 134]], \"s_min\": 49, \"v_min\": 69, \"sampled_pixels\": 67743}, \"yellow\": {\"h_ranges\": [[8, 43]], \"s_min\": 47, \"v_min\": 53, \"sampled_pixels\": 75591}}",
+    "config_morphology_mode": "close_only",
+    "config_kernel_size": 3,
+    "config_morphology_iterations": 1,
+    "config_min_side": 12,
+    "config_min_contour_area": 18.0,
+    "config_aspect_ratio_min": 0.5,
+    "config_aspect_ratio_max": 2.0,
+    "config_max_side_fraction": 0.5,
+    "config_nms_iou_threshold": 0.45,
+    "test_accessed": false
+  },
+  "selection_rule": "Từng nhóm thay đổi chỉ được nhận nếu macro recall không thấp hơn baseline, proposal count <= 1.20x baseline, macro-F1 cải thiện; tie-break theo recall, precision, số proposal và thời gian. Nếu không đủ điều kiện thì giữ config trước.",
+  "pilot_only_warning": "Chỉ 30 ảnh validation pilot; không kết luận tổng quát hóa."
+}

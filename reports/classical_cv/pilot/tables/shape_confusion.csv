@@ -1,0 +1,4 @@
+﻿expected_shape_hypothesis,circle,no_contour,other,rectangle,square,triangle
+circle,27,3,3,34,32,2
+rectangle,3,0,0,1,5,0
+triangle,0,0,0,13,14,8

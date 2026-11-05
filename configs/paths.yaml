@@ -1,0 +1,12 @@
+project_root: .
+raw_data: data/raw/vietnam_traffic_sign
+data_audit: data/interim/data_audit
+classical_cv_interim: data/interim/classical_cv
+processed_data: data/processed
+metadata: data/processed/metadata
+detection: data/processed/detection
+classification: data/processed/classification
+classification_aug: data/processed/classification_aug
+reports: reports
+models: models
+logs: logs

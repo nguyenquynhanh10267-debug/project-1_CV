@@ -1,0 +1,54 @@
+﻿class_id,positive_candidates,positive_images,name_vi,name_en
+0,9,9,Đường người đi bộ cắt ngang,Pedestrian Crossing
+1,0,0,Đường giao nhau (ngã ba bên phải),Equal-level Intersection
+2,7,7,Cấm đi ngược chiều,No Entry
+3,7,7,Phải đi vòng sang bên phải,Right Turn Only
+4,1,1,Giao nhau với đường đồng cấp,Intersection
+5,7,7,Giao nhau với đường không ưu tiên,Intersection with a non-priority road
+6,8,8,Chỗ ngoặt nguy hiểm vòng bên trái,Danger zone on the left
+7,5,5,Cấm rẽ trái,No Left Turn
+8,6,6,Bến xe buýt,Bus Stop
+9,1,1,Nơi giao nhau chạy theo vòng xuyến,Roundabout
+10,7,7,Cấm dừng và đỗ xe,No Stopping and No Parking
+11,1,1,Chỗ quay xe,U-Turn Allowed
+12,7,7,Biển gộp làn đường theo phương tiện,Lane Allocation
+13,3,3,Đi chậm,Slow Down
+14,0,0,Cấm xe tải,No Trucks Allowed
+15,0,0,Đường bị thu hẹp về phía phải,Narrow Road on the Right
+16,0,0,Giới hạn chiều cao,Height Limit
+17,2,2,Cấm quay đầu,No U-Turn
+18,1,1,Cấm ô tô khách và ô tô tải,No Passenger Cars and Trucks
+19,1,1,Cấm rẽ phải và quay đầu,No U-Turn and No Right Turn
+20,0,0,Cấm ô tô,No Cars Allowed
+21,1,1,Đường bị thu hẹp về phía trái,Narrow Road on the Left
+22,3,3,Gồ giảm tốc phía trước,Uneven Road
+23,0,0,Cấm xe hai và ba bánh,No Two or Three-wheeled Vehicles
+24,0,0,Kiểm tra,Customs Checkpoint
+25,0,0,Chỉ dành cho xe máy*,Motorcycles Only
+26,2,2,Chướng ngoại vật phía trước,Obstacle on the Road
+27,2,2,Trẻ em,Children Present
+28,0,0,Xe tải và xe công*,Trucks and Containers
+29,1,1,Cấm mô tô và xe máy,No Motorcycles Allowed
+30,0,0,Chỉ dành cho xe tải*,Trucks Only
+31,1,1,Đường có camera giám sát,Road with Surveillance Camera
+32,4,4,Cấm rẽ phải,No Right Turn
+33,0,0,"Nhiều chỗ ngoặt nguy hiểm liên tiếp, chỗ đầu tiên sang phải",Double curve first to right
+34,1,1,Cấm xe sơ-mi rơ-moóc,No Containers Allowed
+35,1,1,Cấm rẽ trái và phải,No Left or Right Turn
+36,1,1,Cấm đi thẳng và rẽ phải,No Straight and Right Turn
+37,1,1,Đường giao nhau (ngã ba bên trái),Intersection with T-Junction
+38,0,0,Giới hạn tốc độ (50km/h),Speed limit (50km/h)
+39,4,3,Giới hạn tốc độ (60km/h),Speed limit (60km/h)
+40,0,0,Giới hạn tốc độ (80km/h),Speed limit (80km/h)
+41,3,3,Giới hạn tốc độ (40km/h),Speed limit (40km/h)
+42,0,0,Các xe chỉ được rẽ trái,Left Turn
+43,1,1,Chiều cao tĩnh không thực tế,Low Clearance
+44,1,1,Nguy hiểm khác,Other Danger
+45,2,2,Đường một chiều,One-way street
+46,8,8,Cấm đỗ xe,No Parking
+47,0,0,Cấm ô tô quay đầu xe (được rẽ trái),No U-Turn for Cars
+48,1,1,Giao nhau với đường sắt có rào chắn,Level Crossing with Barriers
+49,2,2,Cấm rẽ trái và quay đầu xe,No U-Turn and No Left Turn
+50,2,2,Chỗ ngoặt nguy hiểm vòng bên phải,Danger zone on the right
+51,0,0,Chú ý chướng ngại vật – vòng tránh sang bên phải,Warning: Obstacle ahead – pass on the right
+52,0,0,Nền,Background

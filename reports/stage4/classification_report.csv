@@ -1,0 +1,48 @@
+﻿class_id,class_name,precision,recall,f1_score,support
+0,Đường người đi bộ cắt ngang,0.1111111111111111,0.3333333333333333,0.16666666666666666,3
+1,Đường giao nhau (ngã ba bên phải),0.0,0.0,0.0,1
+2,Cấm đi ngược chiều,0.0,0.0,0.0,1
+3,Phải đi vòng sang bên phải,1.0,1.0,1.0,2
+4,Giao nhau với đường đồng cấp,0.0,0.0,0.0,1
+5,Giao nhau với đường không ưu tiên,0.0,0.0,0.0,1
+6,Chỗ ngoặt nguy hiểm vòng bên trái,0.5,1.0,0.6666666666666666,1
+7,Cấm rẽ trái,0.0,0.0,0.0,1
+8,Bến xe buýt,0.6666666666666666,1.0,0.8,2
+9,Nơi giao nhau chạy theo vòng xuyến,1.0,1.0,1.0,1
+10,Cấm dừng và đỗ xe,0.45454545454545453,0.5,0.47619047619047616,10
+11,Chỗ quay xe,1.0,1.0,1.0,1
+12,Biển gộp làn đường theo phương tiện,1.0,1.0,1.0,1
+13,Đi chậm,0.0,0.0,0.0,2
+14,Cấm xe tải,0.0,0.0,0.0,1
+15,Đường bị thu hẹp về phía phải,0.0,0.0,0.0,1
+16,Giới hạn chiều cao,0.0,0.0,0.0,1
+17,Cấm quay đầu,0.3333333333333333,1.0,0.5,1
+18,Cấm ô tô khách và ô tô tải,0.0,0.0,0.0,5
+19,Cấm rẽ phải và quay đầu,0.0,0.0,0.0,1
+20,Cấm ô tô,0.0,0.0,0.0,1
+21,Đường bị thu hẹp về phía trái,0.0,0.0,0.0,1
+22,Gồ giảm tốc phía trước,0.0,0.0,0.0,4
+23,Cấm xe hai và ba bánh,0.5,0.6666666666666666,0.5714285714285714,6
+24,Kiểm tra,1.0,1.0,1.0,2
+25,Chỉ dành cho xe máy*,0.0,0.0,0.0,1
+26,Chướng ngoại vật phía trước,0.5,1.0,0.6666666666666666,1
+28,Xe tải và xe công*,0.0,0.0,0.0,1
+30,Chỉ dành cho xe tải*,0.0,0.0,0.0,3
+31,Đường có camera giám sát,1.0,1.0,1.0,1
+32,Cấm rẽ phải,0.3333333333333333,0.3333333333333333,0.3333333333333333,3
+34,Cấm xe sơ-mi rơ-moóc,0.0,0.0,0.0,1
+35,Cấm rẽ trái và phải,1.0,1.0,1.0,1
+36,Cấm đi thẳng và rẽ phải,0.0,0.0,0.0,3
+37,Đường giao nhau (ngã ba bên trái),0.0,0.0,0.0,1
+38,Giới hạn tốc độ (50km/h),1.0,1.0,1.0,3
+39,Giới hạn tốc độ (60km/h),0.0,0.0,0.0,2
+40,Giới hạn tốc độ (80km/h),0.0,0.0,0.0,1
+41,Giới hạn tốc độ (40km/h),0.0,0.0,0.0,7
+43,Chiều cao tĩnh không thực tế,0.0,0.0,0.0,1
+45,Đường một chiều,1.0,1.0,1.0,1
+46,Cấm đỗ xe,0.15384615384615385,0.5,0.23529411764705882,4
+47,Cấm ô tô quay đầu xe (được rẽ trái),1.0,1.0,1.0,1
+49,Cấm rẽ trái và quay đầu xe,0.18181818181818182,1.0,0.3076923076923077,2
+50,Chỗ ngoặt nguy hiểm vòng bên phải,0.0,0.0,0.0,2
+macro_avg,Macro average,0.3052145385478719,0.3851851851851852,0.3271986401398166,92
+weighted_avg,Weighted average,0.2883095165703861,0.3695652173913043,0.31174315880198233,92
