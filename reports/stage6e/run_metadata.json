@@ -1,0 +1,52 @@
+{
+  "stage": "stage6e",
+  "dataset_version": "clean_v1",
+  "validation_images": 355,
+  "validation_ground_truth_boxes": 805,
+  "test_accessed": false,
+  "unknown_images_accessed": false,
+  "training_performed": false,
+  "hpo_performed": false,
+  "random_seed": 42,
+  "iou_threshold": 0.5,
+  "gate_decision_threshold": 0.0,
+  "candidate_generator_source_sha256": "ed72bdeab9c7cc53e30dafd406b04c30731eb85e460bfffd3fb37539e25cde88",
+  "hsv_thresholds_sha256": "8ddd75c3952d9daae6a4b624c602ca3de9711c14e6652c748ddb2aee2e14ac30",
+  "background_gate_sha256": "5431ce5d0091def4b159e55061f9b7623458905e4ed7fd9ebd9fec183ae6c7e8",
+  "balanced_svm_sha256": "daaf515596f291471ef5922cfbeb3d4c9a60ae38db925bed3d272e73eb3e3c82",
+  "pilot_images": 30,
+  "smoke_images": 5,
+  "full_images": 355,
+  "candidate_generator_config_sha256": "9a874d5f57622a34a38dac4e69c818006612b0046ea58348293757288f57b46d",
+  "candidate_generator_geometry": {
+    "gaussian_blur_kernel": [
+      3,
+      3
+    ],
+    "morphology_mode": "open_close",
+    "morphology_kernel_shape": "ellipse",
+    "morphology_kernel_size": [
+      3,
+      3
+    ],
+    "morphology_iterations": 1,
+    "min_side": 12,
+    "min_contour_area": 18.0,
+    "aspect_ratio_min": 0.5,
+    "aspect_ratio_max": 2.0,
+    "max_side_fraction": null,
+    "nms_iou_threshold": 0.45,
+    "nms_suppresses_when_iou_greater_than_threshold": true
+  },
+  "confusion_matrix_shape": [
+    53,
+    53
+  ],
+  "decision_scores_are_probabilities": false,
+  "ranking_scores": {
+    "A": "Candidate Generator score",
+    "B": "Background Gate decision_function score",
+    "C": "Balanced SVM OVR score at predicted class",
+    "tie_break": "ascending candidate index"
+  }
+}

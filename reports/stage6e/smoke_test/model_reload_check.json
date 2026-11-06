@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "gate_score_original": 1.6177558703862926,
+  "gate_score_reloaded": 1.6177558703862926,
+  "svm_class_original": 2,
+  "svm_class_reloaded": 2,
+  "gate_model_sha256": "5431ce5d0091def4b159e55061f9b7623458905e4ed7fd9ebd9fec183ae6c7e8",
+  "svm_model_sha256": "daaf515596f291471ef5922cfbeb3d4c9a60ae38db925bed3d272e73eb3e3c82"
+}
