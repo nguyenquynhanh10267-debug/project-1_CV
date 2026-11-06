@@ -1,0 +1,53 @@
+﻿class_id,class_name,precision,recall,f1_score,support,predicted_count,metric_status
+0,Đường người đi bộ cắt ngang,0.47058823529411764,0.9696969696969697,0.6336633663366337,33,68,available
+1,Đường giao nhau (ngã ba bên phải),1.0,0.25,0.4,4,1,available
+2,Cấm đi ngược chiều,0.9117647058823529,0.96875,0.9393939393939394,32,34,available
+3,Phải đi vòng sang bên phải,0.9722222222222222,1.0,0.9859154929577465,35,36,available
+4,Giao nhau với đường đồng cấp,0.0,0.0,0.0,9,3,available
+5,Giao nhau với đường không ưu tiên,0.5151515151515151,0.4594594594594595,0.4857142857142857,37,33,available
+6,Chỗ ngoặt nguy hiểm vòng bên trái,0.1864406779661017,0.9166666666666666,0.30985915492957744,12,59,available
+7,Cấm rẽ trái,1.0,0.6956521739130435,0.8205128205128205,23,16,available
+8,Bến xe buýt,0.9375,0.8333333333333334,0.8823529411764706,18,16,available
+9,Nơi giao nhau chạy theo vòng xuyến,1.0,1.0,1.0,2,2,available
+10,Cấm dừng và đỗ xe,0.9153846153846154,0.9916666666666667,0.952,120,130,available
+11,Chỗ quay xe,1.0,1.0,1.0,3,3,available
+12,Biển gộp làn đường theo phương tiện,0.8928571428571429,1.0,0.9433962264150944,25,28,available
+13,Đi chậm,0.8,0.2247191011235955,0.3508771929824561,89,25,available
+14,Cấm xe tải,1.0,1.0,1.0,10,10,available
+15,Đường bị thu hẹp về phía phải,1.0,1.0,1.0,8,8,available
+16,Giới hạn chiều cao,1.0,0.3333333333333333,0.5,3,1,available
+17,Cấm quay đầu,0.5,0.6666666666666666,0.5714285714285714,3,4,available
+18,Cấm ô tô khách và ô tô tải,1.0,0.7647058823529411,0.8666666666666667,34,26,available
+19,Cấm rẽ phải và quay đầu,1.0,1.0,1.0,3,3,available
+20,Cấm ô tô,0.2,1.0,0.3333333333333333,1,5,available
+21,Đường bị thu hẹp về phía trái,1.0,1.0,1.0,2,2,available
+22,Gồ giảm tốc phía trước,1.0,0.5454545454545454,0.7058823529411765,22,12,available
+23,Cấm xe hai và ba bánh,0.78125,0.9803921568627451,0.8695652173913043,51,64,available
+24,Kiểm tra,1.0,0.8333333333333334,0.9090909090909091,12,10,available
+25,Chỉ dành cho xe máy*,0.0,0.0,0.0,7,0,available
+26,Chướng ngoại vật phía trước,1.0,0.4444444444444444,0.6153846153846154,9,4,available
+27,Trẻ em,,,,0,0,N/A_no_validation_ground_truth
+28,Xe tải và xe công*,0.0,0.0,0.0,1,0,available
+29,Cấm mô tô và xe máy,,,,0,0,N/A_no_validation_ground_truth
+30,Chỉ dành cho xe tải*,0.9795918367346939,0.96,0.9696969696969697,50,49,available
+31,Đường có camera giám sát,1.0,0.6666666666666666,0.8,3,2,available
+32,Cấm rẽ phải,0.9,0.4186046511627907,0.5714285714285714,43,20,available
+33,"Nhiều chỗ ngoặt nguy hiểm liên tiếp, chỗ đầu tiên sang phải",,,,0,0,N/A_no_validation_ground_truth
+34,Cấm xe sơ-mi rơ-moóc,1.0,1.0,1.0,8,8,available
+35,Cấm rẽ trái và phải,1.0,1.0,1.0,3,3,available
+36,Cấm đi thẳng và rẽ phải,1.0,0.6,0.75,40,24,available
+37,Đường giao nhau (ngã ba bên trái),1.0,0.3076923076923077,0.47058823529411764,13,4,available
+38,Giới hạn tốc độ (50km/h),0.6666666666666666,1.0,0.8,14,21,available
+39,Giới hạn tốc độ (60km/h),0.6428571428571429,0.782608695652174,0.7058823529411765,23,28,available
+40,Giới hạn tốc độ (80km/h),0.6666666666666666,0.8571428571428571,0.75,7,9,available
+41,Giới hạn tốc độ (40km/h),0.4782608695652174,0.825,0.6055045871559633,40,69,available
+42,Các xe chỉ được rẽ trái,,,,0,0,N/A_no_validation_ground_truth
+43,Chiều cao tĩnh không thực tế,1.0,1.0,1.0,1,1,available
+44,Nguy hiểm khác,,,,0,0,N/A_no_validation_ground_truth
+45,Đường một chiều,1.0,0.88,0.9361702127659575,25,22,available
+46,Cấm đỗ xe,1.0,0.9827586206896551,0.991304347826087,58,57,available
+47,Cấm ô tô quay đầu xe (được rẽ trái),1.0,1.0,1.0,6,6,available
+48,Giao nhau với đường sắt có rào chắn,,,,0,7,N/A_no_validation_ground_truth
+49,Cấm rẽ trái và quay đầu xe,0.875,0.9245283018867925,0.8990825688073395,53,56,available
+50,Chỗ ngoặt nguy hiểm vòng bên phải,0.375,0.6,0.46153846153846156,10,16,available
+51,Chú ý chướng ngại vật – vòng tránh sang bên phải,,,,0,0,N/A_no_validation_ground_truth

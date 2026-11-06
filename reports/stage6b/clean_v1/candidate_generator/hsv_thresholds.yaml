@@ -1,0 +1,52 @@
+red:
+  h_ranges:
+  - - 0
+    - 12
+  - - 168
+    - 179
+  s_min: 48
+  v_min: 75
+yellow:
+  h_ranges:
+  - - 13
+    - 42
+  s_min: 46
+  v_min: 53
+blue:
+  h_ranges:
+  - - 95
+    - 134
+  s_min: 47
+  v_min: 80
+calibration:
+  dataset_version: clean_v1
+  source_split: clean train only
+  source_images: 1839
+  source_bounding_boxes: 4848
+  calibration_manifest: calibration_manifest.csv
+  hsv_distribution: hsv_distribution.csv
+  broad_color_priors:
+    red:
+      h_ranges:
+      - - 0
+        - 12
+      - - 168
+        - 179
+      s_min: 40
+    yellow:
+      h_ranges:
+      - - 13
+        - 42
+      s_min: 40
+    blue:
+      h_ranges:
+      - - 90
+        - 135
+      s_min: 40
+  sampling: GT bbox ROI after Gaussian 3x3 blur; broad HSV prior; max 512 deterministic
+    evenly spaced pixels per bbox/color
+  threshold_derivation: Hue 1st-99th percentile (circular for red); S/V 10th percentile
+    of candidate positive pixels
+  validation_metadata_read_before_freeze: true
+  validation_pixels_accessed_before_freeze: false
+  test_accessed: false

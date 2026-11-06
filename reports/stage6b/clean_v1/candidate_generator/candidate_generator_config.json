@@ -1,0 +1,78 @@
+{
+  "dataset_version": "clean_v1",
+  "thresholds_file": "hsv_thresholds.yaml",
+  "thresholds_sha256": "8ddd75c3952d9daae6a4b624c602ca3de9711c14e6652c748ddb2aee2e14ac30",
+  "calibration_manifest_sha256": "69b7113416f8d3c3d8a24a2341a576cc31df087c1d5f44f96e234e8ead00185e",
+  "hsv_distribution_sha256": "5789485c5b0aab9f4be22aba7d6bb24a2a36ce9b822f4265c0508f01d79592f1",
+  "source_train_image_manifest_sha256": "6aa3e70ff1bd1d583ef4bd6226f4d14b28cb6a42bfb8d8792c153ec159a607bf",
+  "source_train_detection_manifest_sha256": "c4b2aecadef63c693d40051b5fa1f02144581d8fd02d6e7fb1771204f2006b1f",
+  "calibration": {
+    "source_split": "clean train only",
+    "broad_color_priors": {
+      "red": {
+        "h_ranges": [
+          [
+            0,
+            12
+          ],
+          [
+            168,
+            179
+          ]
+        ],
+        "s_min": 40
+      },
+      "yellow": {
+        "h_ranges": [
+          [
+            13,
+            42
+          ]
+        ],
+        "s_min": 40
+      },
+      "blue": {
+        "h_ranges": [
+          [
+            90,
+            135
+          ]
+        ],
+        "s_min": 40
+      }
+    },
+    "sampling": "GT bbox ROI after Gaussian 3x3 blur; broad HSV prior; max 512 deterministic evenly spaced pixels per bbox/color",
+    "threshold_derivation": "Hue 1st-99th percentile (circular for red); S/V 10th percentile of candidate positive pixels",
+    "validation_metadata_read_before_freeze": true,
+    "validation_pixels_accessed_before_freeze": false,
+    "test_accessed": false
+  },
+  "geometry": {
+    "gaussian_blur_kernel": [
+      3,
+      3
+    ],
+    "morphology_mode": "open_close",
+    "morphology_kernel_shape": "ellipse",
+    "morphology_kernel_size": [
+      3,
+      3
+    ],
+    "morphology_iterations": 1,
+    "min_side": 12,
+    "min_contour_area": 18.0,
+    "aspect_ratio_min": 0.5,
+    "aspect_ratio_max": 2.0,
+    "max_side_fraction": null,
+    "nms_iou_threshold": 0.45,
+    "nms_suppresses_when_iou_greater_than_threshold": true
+  },
+  "evaluation": {
+    "split": "val",
+    "iou_threshold": 0.5,
+    "matching": "stable score-descending greedy one-to-one; class-agnostic",
+    "validation_metadata_read_before_freeze": true,
+    "validation_pixels_accessed_before_freeze": false
+  },
+  "test_accessed": false
+}

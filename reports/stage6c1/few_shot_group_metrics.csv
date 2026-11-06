@@ -1,0 +1,4 @@
+﻿train_frequency_group,train_samples_min,train_samples_max,class_count_in_group,validation_classes_in_group,mean_recall_baseline,mean_recall_balanced,mean_f1_baseline,mean_f1_balanced
+Very few (<=10 train),0,10,7,4,0.25,0.75,0.25,0.7105263157894737
+Few (11-30 train),11,30,13,10,0.35333333333333333,0.6572549019607843,0.41666666666666663,0.6655791335101681
+More (>30 train),31,1000000000,32,29,0.7263737084419823,0.7269967418299714,0.671537989350844,0.6874979065164681

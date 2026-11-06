@@ -1,0 +1,53 @@
+﻿class_id,train_crops,val_crops,name_vi,name_en,train_annotations,val_annotations,train_disk_files,val_disk_files,stage4_train_crops,stage4_val_crops,train_below_10,train_below_30,train_below_50,manifest_disk_match,stage4_crop_counts_match
+0,224,33,Đường người đi bộ cắt ngang,Pedestrian Crossing,224,33,224,33,224,33,False,False,False,True,True
+1,14,4,Đường giao nhau (ngã ba bên phải),Equal-level Intersection,14,4,14,4,14,4,False,True,True,True,True
+2,293,32,Cấm đi ngược chiều,No Entry,336,33,293,32,293,32,False,False,False,True,True
+3,288,35,Phải đi vòng sang bên phải,Right Turn Only,332,35,288,35,288,35,False,False,False,True,True
+4,12,9,Giao nhau với đường đồng cấp,Intersection,12,9,12,9,12,9,False,True,True,True,True
+5,190,37,Giao nhau với đường không ưu tiên,Intersection with a non-priority road,190,37,190,37,190,37,False,False,False,True,True
+6,157,12,Chỗ ngoặt nguy hiểm vòng bên trái,Danger zone on the left,157,12,157,12,157,12,False,False,False,True,True
+7,186,23,Cấm rẽ trái,No Left Turn,186,23,186,23,186,23,False,False,False,True,True
+8,185,18,Bến xe buýt,Bus Stop,185,18,185,18,185,18,False,False,False,True,True
+9,39,2,Nơi giao nhau chạy theo vòng xuyến,Roundabout,39,2,39,2,39,2,False,False,True,True,True
+10,797,120,Cấm dừng và đỗ xe,No Stopping and No Parking,828,123,797,120,797,120,False,False,False,True,True
+11,18,3,Chỗ quay xe,U-Turn Allowed,18,3,18,3,18,3,False,True,True,True,True
+12,236,25,Biển gộp làn đường theo phương tiện,Lane Allocation,236,25,236,25,236,25,False,False,False,True,True
+13,214,89,Đi chậm,Slow Down,214,89,214,89,214,89,False,False,False,True,True
+14,11,10,Cấm xe tải,No Trucks Allowed,11,10,11,10,11,10,False,True,True,True,True
+15,20,8,Đường bị thu hẹp về phía phải,Narrow Road on the Right,20,8,20,8,20,8,False,True,True,True,True
+16,61,3,Giới hạn chiều cao,Height Limit,61,3,61,3,61,3,False,False,False,True,True
+17,102,3,Cấm quay đầu,No U-Turn,102,3,102,3,102,3,False,False,False,True,True
+18,148,34,Cấm ô tô khách và ô tô tải,No Passenger Cars and Trucks,148,34,148,34,148,34,False,False,False,True,True
+19,25,3,Cấm rẽ phải và quay đầu,No U-Turn and No Right Turn,25,3,25,3,25,3,False,True,True,True,True
+20,50,1,Cấm ô tô,No Cars Allowed,50,1,50,1,50,1,False,False,False,True,True
+21,9,2,Đường bị thu hẹp về phía trái,Narrow Road on the Left,9,2,9,2,9,2,True,True,True,True,True
+22,52,22,Gồ giảm tốc phía trước,Uneven Road,52,22,52,22,52,22,False,False,False,True,True
+23,357,51,Cấm xe hai và ba bánh,No Two or Three-wheeled Vehicles,357,51,357,51,357,51,False,False,False,True,True
+24,21,12,Kiểm tra,Customs Checkpoint,21,12,21,12,21,12,False,True,True,True,True
+25,17,7,Chỉ dành cho xe máy*,Motorcycles Only,17,7,17,7,17,7,False,True,True,True,True
+26,63,9,Chướng ngoại vật phía trước,Obstacle on the Road,63,9,63,9,63,9,False,False,False,True,True
+27,36,0,Trẻ em,Children Present,36,0,36,0,36,0,False,False,True,True,True
+28,26,1,Xe tải và xe công*,Trucks and Containers,26,1,26,1,26,1,False,True,True,True,True
+29,45,0,Cấm mô tô và xe máy,No Motorcycles Allowed,45,0,45,0,45,0,False,False,True,True,True
+30,80,50,Chỉ dành cho xe tải*,Trucks Only,80,50,80,50,80,50,False,False,False,True,True
+31,16,3,Đường có camera giám sát,Road with Surveillance Camera,16,3,16,3,16,3,False,True,True,True,True
+32,124,43,Cấm rẽ phải,No Right Turn,124,43,124,43,124,43,False,False,False,True,True
+33,19,0,"Nhiều chỗ ngoặt nguy hiểm liên tiếp, chỗ đầu tiên sang phải",Double curve first to right,19,0,19,0,19,0,False,True,True,True,True
+34,63,8,Cấm xe sơ-mi rơ-moóc,No Containers Allowed,64,8,63,8,63,8,False,False,False,True,True
+35,83,3,Cấm rẽ trái và phải,No Left or Right Turn,83,3,83,3,83,3,False,False,False,True,True
+36,27,40,Cấm đi thẳng và rẽ phải,No Straight and Right Turn,27,40,27,40,27,40,False,True,True,True,True
+37,26,13,Đường giao nhau (ngã ba bên trái),Intersection with T-Junction,26,13,26,13,26,13,False,True,True,True,True
+38,169,14,Giới hạn tốc độ (50km/h),Speed limit (50km/h),169,14,169,14,169,14,False,False,False,True,True
+39,303,23,Giới hạn tốc độ (60km/h),Speed limit (60km/h),303,23,303,23,303,23,False,False,False,True,True
+40,129,7,Giới hạn tốc độ (80km/h),Speed limit (80km/h),129,7,129,7,129,7,False,False,False,True,True
+41,191,40,Giới hạn tốc độ (40km/h),Speed limit (40km/h),191,40,191,40,191,40,False,False,False,True,True
+42,17,0,Các xe chỉ được rẽ trái,Left Turn,17,0,17,0,17,0,False,True,True,True,True
+43,24,1,Chiều cao tĩnh không thực tế,Low Clearance,24,1,24,1,24,1,False,True,True,True,True
+44,3,0,Nguy hiểm khác,Other Danger,3,0,3,0,3,0,True,True,True,True,True
+45,152,25,Đường một chiều,One-way street,152,25,152,25,152,25,False,False,False,True,True
+46,300,58,Cấm đỗ xe,No Parking,300,58,300,58,300,58,False,False,False,True,True
+47,10,6,Cấm ô tô quay đầu xe (được rẽ trái),No U-Turn for Cars,10,6,10,6,10,6,False,True,True,True,True
+48,41,0,Giao nhau với đường sắt có rào chắn,Level Crossing with Barriers,41,0,41,0,41,0,False,False,True,True,True
+49,150,53,Cấm rẽ trái và quay đầu xe,No U-Turn and No Left Turn,150,53,150,53,150,53,False,False,False,True,True
+50,75,10,Chỗ ngoặt nguy hiểm vòng bên phải,Danger zone on the right,75,10,75,10,75,10,False,False,False,True,True
+51,5,0,Chú ý chướng ngại vật – vòng tránh sang bên phải,Warning: Obstacle ahead – pass on the right,5,0,5,0,5,0,True,True,True,True,True

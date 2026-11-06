@@ -1,0 +1,53 @@
+﻿class_id,class_name_vi,class_name_en,train_support,ground_truth_support,predicted_support,precision,recall,f1
+0,Đường người đi bộ cắt ngang,Pedestrian Crossing,182,27,79,0.31645569620253167,0.9259259259259259,0.4716981132075472
+1,Đường giao nhau (ngã ba bên phải),Equal-level Intersection,12,2,0,0.0,0.0,0.0
+2,Cấm đi ngược chiều,No Entry,241,26,32,0.78125,0.9615384615384616,0.8620689655172413
+3,Phải đi vòng sang bên phải,Right Turn Only,237,28,29,0.9655172413793104,1.0,0.9824561403508771
+4,Giao nhau với đường đồng cấp,Intersection,8,7,0,0.0,0.0,0.0
+5,Giao nhau với đường không ưu tiên,Intersection with a non-priority road,158,32,32,0.125,0.125,0.125
+6,Chỗ ngoặt nguy hiểm vòng bên trái,Danger zone on the left,127,9,35,0.22857142857142856,0.8888888888888888,0.36363636363636365
+7,Cấm rẽ trái,No Left Turn,148,17,11,1.0,0.6470588235294118,0.7857142857142857
+8,Bến xe buýt,Bus Stop,144,14,13,0.9230769230769231,0.8571428571428571,0.8888888888888888
+9,Nơi giao nhau chạy theo vòng xuyến,Roundabout,32,1,1,1.0,1.0,1.0
+10,Cấm dừng và đỗ xe,No Stopping and No Parking,635,97,112,0.8571428571428571,0.9896907216494846,0.9186602870813397
+11,Chỗ quay xe,U-Turn Allowed,12,2,2,1.0,1.0,1.0
+12,Biển gộp làn đường theo phương tiện,Lane Allocation,192,21,23,0.9130434782608695,1.0,0.9545454545454546
+13,Đi chậm,Slow Down,165,66,23,0.5652173913043478,0.19696969696969696,0.29213483146067415
+14,Cấm xe tải,No Trucks Allowed,9,8,0,0.0,0.0,0.0
+15,Đường bị thu hẹp về phía phải,Narrow Road on the Right,10,7,0,0.0,0.0,0.0
+16,Giới hạn chiều cao,Height Limit,48,3,1,1.0,0.3333333333333333,0.5
+17,Cấm quay đầu,No U-Turn,83,1,3,0.3333333333333333,1.0,0.5
+18,Cấm ô tô khách và ô tô tải,No Passenger Cars and Trucks,121,30,17,1.0,0.5666666666666667,0.723404255319149
+19,Cấm rẽ phải và quay đầu,No U-Turn and No Right Turn,20,1,1,1.0,1.0,1.0
+20,Cấm ô tô,No Cars Allowed,44,0,0,N/A,N/A,N/A
+21,Đường bị thu hẹp về phía trái,Narrow Road on the Left,8,0,0,N/A,N/A,N/A
+22,Gồ giảm tốc phía trước,Uneven Road,45,19,7,1.0,0.3684210526315789,0.5384615384615384
+23,Cấm xe hai và ba bánh,No Two or Three-wheeled Vehicles,287,42,56,0.7321428571428571,0.9761904761904762,0.8367346938775511
+24,Kiểm tra,Customs Checkpoint,16,10,5,1.0,0.5,0.6666666666666666
+25,Chỉ dành cho xe máy*,Motorcycles Only,14,6,0,0.0,0.0,0.0
+26,Chướng ngoại vật phía trước,Obstacle on the Road,48,7,2,0.5,0.14285714285714285,0.2222222222222222
+27,Trẻ em,Children Present,28,0,0,N/A,N/A,N/A
+28,Xe tải và xe công*,Trucks and Containers,18,1,0,0.0,0.0,0.0
+29,Cấm mô tô và xe máy,No Motorcycles Allowed,39,0,0,N/A,N/A,N/A
+30,Chỉ dành cho xe tải*,Trucks Only,70,42,41,0.975609756097561,0.9523809523809523,0.963855421686747
+31,Đường có camera giám sát,Road with Surveillance Camera,12,3,1,1.0,0.3333333333333333,0.5
+32,Cấm rẽ phải,No Right Turn,94,33,16,0.8125,0.3939393939393939,0.5306122448979592
+33,"Nhiều chỗ ngoặt nguy hiểm liên tiếp, chỗ đầu tiên sang phải",Double curve first to right,14,0,0,N/A,N/A,N/A
+34,Cấm xe sơ-mi rơ-moóc,No Containers Allowed,52,5,13,0.38461538461538464,1.0,0.5555555555555556
+35,Cấm rẽ trái và phải,No Left or Right Turn,69,2,2,1.0,1.0,1.0
+36,Cấm đi thẳng và rẽ phải,No Straight and Right Turn,25,34,17,1.0,0.5,0.6666666666666666
+37,Đường giao nhau (ngã ba bên trái),Intersection with T-Junction,24,10,2,1.0,0.2,0.3333333333333333
+38,Giới hạn tốc độ (50km/h),Speed limit (50km/h),133,11,13,0.7692307692307693,0.9090909090909091,0.8333333333333334
+39,Giới hạn tốc độ (60km/h),Speed limit (60km/h),240,21,39,0.4358974358974359,0.8095238095238095,0.5666666666666667
+40,Giới hạn tốc độ (80km/h),Speed limit (80km/h),109,6,6,0.3333333333333333,0.3333333333333333,0.3333333333333333
+41,Giới hạn tốc độ (40km/h),Speed limit (40km/h),149,29,44,0.29545454545454547,0.4482758620689655,0.3561643835616438
+42,Các xe chỉ được rẽ trái,Left Turn,16,0,0,N/A,N/A,N/A
+43,Chiều cao tĩnh không thực tế,Low Clearance,17,1,0,0.0,0.0,0.0
+44,Nguy hiểm khác,Other Danger,2,0,0,N/A,N/A,N/A
+45,Đường một chiều,One-way street,128,20,18,1.0,0.9,0.9473684210526315
+46,Cấm đỗ xe,No Parking,244,47,46,0.9565217391304348,0.9361702127659575,0.946236559139785
+47,Cấm ô tô quay đầu xe (được rẽ trái),No U-Turn for Cars,6,5,5,1.0,1.0,1.0
+48,Giao nhau với đường sắt có rào chắn,Level Crossing with Barriers,35,0,5,N/A,N/A,N/A
+49,Cấm rẽ trái và quay đầu xe,No U-Turn and No Left Turn,122,41,45,0.8222222222222222,0.9024390243902439,0.8604651162790697
+50,Chỗ ngoặt nguy hiểm vòng bên phải,Danger zone on the right,59,8,5,0.8,0.5,0.6153846153846154
+51,Chú ý chướng ngại vật – vòng tránh sang bên phải,Warning: Obstacle ahead – pass on the right,4,0,0,N/A,N/A,N/A

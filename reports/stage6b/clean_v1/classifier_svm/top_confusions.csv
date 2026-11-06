@@ -1,0 +1,79 @@
+﻿true_class_id,true_class_name_en,predicted_class_id,predicted_class_name_en,count
+5,Intersection with a non-priority road,0,Pedestrian Crossing,26
+13,Slow Down,6,Danger zone on the left,26
+13,Slow Down,5,Intersection with a non-priority road,19
+36,No Straight and Right Turn,23,No Two or Three-wheeled Vehicles,11
+32,No Right Turn,39,Speed limit (60km/h),9
+14,No Trucks Allowed,34,No Containers Allowed,8
+18,No Passenger Cars and Trucks,41,Speed limit (40km/h),7
+22,Uneven Road,0,Pedestrian Crossing,7
+41,Speed limit (40km/h),39,Speed limit (60km/h),7
+15,Narrow Road on the Right,0,Pedestrian Crossing,6
+25,Motorcycles Only,41,Speed limit (40km/h),6
+13,Slow Down,48,Level Crossing with Barriers,5
+18,No Passenger Cars and Trucks,2,No Entry,5
+22,Uneven Road,13,Slow Down,5
+32,No Right Turn,41,Speed limit (40km/h),5
+37,Intersection with T-Junction,10,No Stopping and No Parking,5
+36,No Straight and Right Turn,40,Speed limit (80km/h),4
+4,Intersection,5,Intersection with a non-priority road,3
+24,Customs Checkpoint,41,Speed limit (40km/h),3
+32,No Right Turn,49,No U-Turn and No Left Turn,3
+40,Speed limit (80km/h),39,Speed limit (60km/h),3
+41,Speed limit (40km/h),49,No U-Turn and No Left Turn,3
+46,No Parking,10,No Stopping and No Parking,3
+50,Danger zone on the right,0,Pedestrian Crossing,3
+0,Pedestrian Crossing,5,Intersection with a non-priority road,2
+1,Equal-level Intersection,0,Pedestrian Crossing,2
+7,No Left Turn,23,No Two or Three-wheeled Vehicles,2
+13,Slow Down,0,Pedestrian Crossing,2
+16,Height Limit,41,Speed limit (40km/h),2
+26,Obstacle on the Road,0,Pedestrian Crossing,2
+26,Obstacle on the Road,5,Intersection with a non-priority road,2
+26,Obstacle on the Road,13,Slow Down,2
+30,Trucks Only,10,No Stopping and No Parking,2
+32,No Right Turn,38,Speed limit (50km/h),2
+36,No Straight and Right Turn,39,Speed limit (60km/h),2
+37,Intersection with T-Junction,0,Pedestrian Crossing,2
+39,Speed limit (60km/h),49,No U-Turn and No Left Turn,2
+45,One-way street,12,Lane Allocation,2
+49,No U-Turn and No Left Turn,0,Pedestrian Crossing,2
+49,No U-Turn and No Left Turn,10,No Stopping and No Parking,2
+2,No Entry,38,Speed limit (50km/h),1
+4,Intersection,0,Pedestrian Crossing,1
+4,Intersection,13,Slow Down,1
+4,Intersection,41,Speed limit (40km/h),1
+4,Intersection,50,Danger zone on the right,1
+5,Intersection with a non-priority road,13,Slow Down,1
+5,Intersection with a non-priority road,41,Speed limit (40km/h),1
+6,Danger zone on the left,23,No Two or Three-wheeled Vehicles,1
+7,No Left Turn,2,No Entry,1
+7,No Left Turn,5,Intersection with a non-priority road,1
+7,No Left Turn,32,No Right Turn,1
+7,No Left Turn,41,Speed limit (40km/h),1
+8,Bus Stop,10,No Stopping and No Parking,1
+8,Bus Stop,41,Speed limit (40km/h),1
+10,No Stopping and No Parking,8,Bus Stop,1
+13,Slow Down,26,Obstacle on the Road,1
+15,Narrow Road on the Right,13,Slow Down,1
+18,No Passenger Cars and Trucks,32,No Right Turn,1
+23,No Two or Three-wheeled Vehicles,10,No Stopping and No Parking,1
+24,Customs Checkpoint,17,No U-Turn,1
+24,Customs Checkpoint,32,No Right Turn,1
+28,Trucks and Containers,30,Trucks Only,1
+31,Road with Surveillance Camera,3,Right Turn Only,1
+31,Road with Surveillance Camera,46,No Parking,1
+32,No Right Turn,23,No Two or Three-wheeled Vehicles,1
+37,Intersection with T-Junction,41,Speed limit (40km/h),1
+38,Speed limit (50km/h),39,Speed limit (60km/h),1
+39,Speed limit (60km/h),10,No Stopping and No Parking,1
+39,Speed limit (60km/h),41,Speed limit (40km/h),1
+40,Speed limit (80km/h),41,Speed limit (40km/h),1
+41,Speed limit (40km/h),0,Pedestrian Crossing,1
+41,Speed limit (40km/h),2,No Entry,1
+41,Speed limit (40km/h),5,Intersection with a non-priority road,1
+41,Speed limit (40km/h),10,No Stopping and No Parking,1
+41,Speed limit (40km/h),17,No U-Turn,1
+41,Speed limit (40km/h),46,No Parking,1
+43,Low Clearance,41,Speed limit (40km/h),1
+50,Danger zone on the right,6,Danger zone on the left,1

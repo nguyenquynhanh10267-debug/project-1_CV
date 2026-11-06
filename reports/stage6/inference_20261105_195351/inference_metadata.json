@@ -1,0 +1,154 @@
+{
+  "mode": "stage6_controlled_inference_and_trace",
+  "started_at": "2026-11-05T19:53:51+07:00",
+  "finished_at": "2026-11-05T19:54:07+07:00",
+  "duration_seconds": 15.851698899874464,
+  "inference_and_trace_seconds": 15.713787800166756,
+  "seed": 42,
+  "images": 30,
+  "image_names": [
+    "0110.jpg",
+    "0184.jpg",
+    "0225.jpg",
+    "0243.jpg",
+    "0445.jpg",
+    "0540.jpg",
+    "0592.jpg",
+    "0606.jpg",
+    "0657.jpg",
+    "0713.jpg",
+    "0738.jpg",
+    "0773.jpg",
+    "0775.jpg",
+    "0816.jpg",
+    "1193.jpg",
+    "1209.jpg",
+    "1404.jpg",
+    "1424.jpg",
+    "1555.jpg",
+    "1571.jpg",
+    "1588.jpg",
+    "2045.jpg",
+    "2046.jpg",
+    "2271.jpg",
+    "2542.jpg",
+    "2632.jpg",
+    "2883.jpg",
+    "3002.jpg",
+    "3157.jpg",
+    "3177.jpg"
+  ],
+  "test_accessed": false,
+  "full_dataset_run": false,
+  "classifier_retrained": false,
+  "model_path": "C:\\Users\\AWESOME\\Downloads\\project 1_CV\\models\\classical_cv\\flatten_v2\\pilot\\candidate_svm.joblib",
+  "model_sha256": "a09f7e261ebf2bd6e82e1c470cae2ef4048f90329aa74a6211ff081eba3861df",
+  "preprocessing": {
+    "name": "rgb_32",
+    "size": 32,
+    "mode": "rgb",
+    "blur": false,
+    "clahe": false,
+    "pca": false,
+    "scaler": false,
+    "kernel": "rbf"
+  },
+  "background_class_id": 52,
+  "iou_threshold": 0.5,
+  "baseline_config": {
+    "morphology_mode": "open_close",
+    "kernel_size": 3,
+    "morphology_iterations": 1,
+    "min_side": 12,
+    "min_contour_area": 18.0,
+    "aspect_ratio_min": 0.5,
+    "aspect_ratio_max": 2.0,
+    "max_side_fraction": null,
+    "nms_iou_threshold": 0.45
+  },
+  "experimental_config_name": "hue_plus_2+morph_close_only+geometry_max_side_half_frame",
+  "experimental_config": {
+    "thresholds": {
+      "red": {
+        "h_ranges": [
+          [
+            0,
+            20
+          ],
+          [
+            161,
+            179
+          ]
+        ],
+        "s_min": 48,
+        "v_min": 61,
+        "sampled_pixels": 142690
+      },
+      "blue": {
+        "h_ranges": [
+          [
+            99,
+            134
+          ]
+        ],
+        "s_min": 49,
+        "v_min": 69,
+        "sampled_pixels": 67743
+      },
+      "yellow": {
+        "h_ranges": [
+          [
+            8,
+            43
+          ]
+        ],
+        "s_min": 47,
+        "v_min": 53,
+        "sampled_pixels": 75591
+      }
+    },
+    "parameters": {
+      "morphology_mode": "close_only",
+      "kernel_size": 3,
+      "morphology_iterations": 1,
+      "min_side": 12,
+      "min_contour_area": 18.0,
+      "aspect_ratio_min": 0.5,
+      "aspect_ratio_max": 2.0,
+      "max_side_fraction": 0.5,
+      "nms_iou_threshold": 0.45
+    }
+  },
+  "summary": {
+    "baseline": {
+      "images": 30,
+      "ground_truth": 93,
+      "candidate_count": 1288,
+      "candidate_matched_tp": 39,
+      "detections_tp": 18,
+      "matched_correct_class": 18,
+      "matched_wrong_class": 17,
+      "matched_background": 4,
+      "unmatched_foreground_candidates": 524,
+      "mean_candidates_per_image": 42.93333333333333,
+      "mean_generator_seconds": 0.015460926682377855,
+      "mean_svm_batch_seconds": 0.11511954667512328
+    },
+    "experimental": {
+      "images": 30,
+      "ground_truth": 93,
+      "candidate_count": 1271,
+      "candidate_matched_tp": 43,
+      "detections_tp": 16,
+      "matched_correct_class": 16,
+      "matched_wrong_class": 19,
+      "matched_background": 8,
+      "unmatched_foreground_candidates": 462,
+      "mean_candidates_per_image": 42.36666666666667,
+      "mean_generator_seconds": 0.01614506999030709,
+      "mean_svm_batch_seconds": 0.11498808332253248
+    }
+  },
+  "baseline_missed_gt_count": 54,
+  "consistency_checks_passed": true
+}

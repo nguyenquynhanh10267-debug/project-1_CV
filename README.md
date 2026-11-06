@@ -468,9 +468,14 @@ project_1_CV/
 ├── src/
 │   ├── inference/
 │   │
+│   ├── traditional_ml/
+│   │   ├── train_svm.py
+│   │   ├── preprocessing.py
+│   │   ├── svm_classifier.py
+│   │   └── detector.py
+│   │
 │   ├── models/
 │   │   ├── train_cnn.py
-│   │   ├── train_svm.py
 │   │   └── train_yolo.py
 │   │
 │   ├── utils/
@@ -509,6 +514,7 @@ Note: The structure above represents the planned organization of the project. So
 | `docs/` | Project documentation |
 | `examples/` | Example images and videos |
 | `src/models/` | Model training scripts |
+| `src/traditional_ml/` | Traditional ML preprocessing, SVM classification, and detection |
 | `src/utils/` | Reusable preprocessing and utility functions |
 | `src/inference/` | Model inference modules |
 | `src/video/` | Video processing modules |
@@ -582,8 +588,22 @@ python src/utils/crop_dataset.py
 ### 10.2. Train SVC
 
 ```bash
-python src/models/train_svm.py
+python src/traditional_ml/train_svm.py --mode pilot --version v2
 ```
+
+The command delegates training to the existing Stage 4 pipeline and exports the
+candidate SVM, class mapping, and preprocessing settings as a versioned bundle
+under `models/traditional_ml/svm/`. A bundle is never overwritten; use a new
+version for each later training run. To package the already saved Stage 4 pilot
+model into `v1` without training again:
+
+```bash
+python src/traditional_ml/train_svm.py --mode pilot --version v1 --export-existing
+```
+
+The reusable inference components are in `src/traditional_ml/`. The historical
+Stage 4–6 scripts and their original artifacts remain under their existing
+paths for reproducibility.
 
 ### 10.3. Train CNN
 
@@ -738,12 +758,13 @@ Future improvements:
 - `data/interim/`: reproducible audit and classical-CV intermediate results.
 - `data/processed/`: detection, classification, metadata, and flattened features.
 - `models/`: inference-time configuration and model artifacts.
+- `models/traditional_ml/svm/<version>/`: versioned SVM model, class mapping,
+  preprocessing configuration, and metadata.
 - `reports/`: audit, preprocessing, and classical-CV reports.
 - `src/traffic_sign/`: importable project package.
 - `scripts/maintenance/`: safe project maintenance utilities.
 - `archive/`: legacy stage scripts retained for reference.
 - `logs/`: local execution and migration logs.
 
-Install the package in editable mode with `pip install -e .` after the importable
-modules have been migrated from `archive/` into `src/traffic_sign/`.
-
+Install the package in editable mode with `pip install -e .` to use the importable
+modules under `src/`.

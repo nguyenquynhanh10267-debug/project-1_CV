@@ -1,0 +1,21 @@
+﻿true_class_id,true_class_name_en,predicted_class_id,predicted_class_name_en,count,baseline_count_same_pair,count_delta_balanced_minus_baseline
+5,Intersection with a non-priority road,0,Pedestrian Crossing,22,26,-4
+13,Slow Down,6,Danger zone on the left,19,26,-7
+13,Slow Down,5,Intersection with a non-priority road,15,19,-4
+10,No Stopping and No Parking,46,No Parking,9,0,9
+13,Slow Down,48,Level Crossing with Barriers,8,5,3
+13,Slow Down,50,Danger zone on the right,8,0,8
+32,No Right Turn,23,No Two or Three-wheeled Vehicles,7,1,6
+22,Uneven Road,0,Pedestrian Crossing,6,7,-1
+25,Motorcycles Only,41,Speed limit (40km/h),6,6,0
+36,No Straight and Right Turn,23,No Two or Three-wheeled Vehicles,6,11,-5
+39,Speed limit (60km/h),40,Speed limit (80km/h),6,0,6
+13,Slow Down,26,Obstacle on the Road,5,1,4
+18,No Passenger Cars and Trucks,2,No Entry,4,5,-1
+18,No Passenger Cars and Trucks,32,No Right Turn,4,1,3
+32,No Right Turn,41,Speed limit (40km/h),4,5,-1
+37,Intersection with T-Junction,10,No Stopping and No Parking,4,5,-1
+46,No Parking,10,No Stopping and No Parking,4,3,1
+4,Intersection,5,Intersection with a non-priority road,3,3,0
+18,No Passenger Cars and Trucks,41,Speed limit (40km/h),3,7,-4
+26,Obstacle on the Road,0,Pedestrian Crossing,3,2,1

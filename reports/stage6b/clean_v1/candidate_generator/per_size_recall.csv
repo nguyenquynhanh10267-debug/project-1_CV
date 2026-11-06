@@ -1,0 +1,4 @@
+﻿size_group,min_short_edge_px,max_short_edge_exclusive_px,ground_truth,matched_gt,missed_gt,recall
+<16 px,0.0,16.0,52,9,43,0.17307692307692307
+16–31 px,16.0,32.0,244,50,194,0.20491803278688525
+>=32 px,32.0,unbounded,509,260,249,0.5108055009823183
