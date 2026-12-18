@@ -1,0 +1,13 @@
+﻿model,size_tier,gt_count,tp,fp,fn,precision,recall,f1
+YOLO11n (clean_v1),Small (<32x32),272,204,126,68,0.6182,0.75,0.6777
+YOLO11n (clean_v1),Medium (32-96),443,358,149,85,0.7061,0.8081,0.7537
+YOLO11n (clean_v1),Large (>=96x96),90,78,10,12,0.8864,0.8667,0.8764
+YOLO11n (clean_v2_aug),Small (<32x32),272,193,61,79,0.7598,0.7096,0.7338
+YOLO11n (clean_v2_aug),Medium (32-96),443,398,87,45,0.8206,0.8984,0.8578
+YOLO11n (clean_v2_aug),Large (>=96x96),90,85,6,5,0.9341,0.9444,0.9392
+RT-DETR-L (clean_v1),Small (<32x32),272,237,167,35,0.5866,0.8713,0.7012
+RT-DETR-L (clean_v1),Medium (32-96),443,402,177,41,0.6943,0.9074,0.7867
+RT-DETR-L (clean_v1),Large (>=96x96),90,86,26,4,0.7679,0.9556,0.8515
+RT-DETR-L (clean_v2_aug),Small (<32x32),272,239,265,33,0.4742,0.8787,0.616
+RT-DETR-L (clean_v2_aug),Medium (32-96),443,426,156,17,0.732,0.9616,0.8312
+RT-DETR-L (clean_v2_aug),Large (>=96x96),90,90,14,0,0.8654,1.0,0.9278

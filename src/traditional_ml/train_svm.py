@@ -68,11 +68,11 @@ def _read_candidate_mapping(path: Path) -> list[dict[str, Any]]:
 def _bundle_target(version: str) -> Path:
     if not version or Path(version).name != version or version in {".", ".."}:
         raise ValueError("version phải là một tên thư mục đơn, ví dụ v1 hoặc v2.")
-    return PROJECT_ROOT / "models" / "traditional_ml" / "svm" / version
+    return PROJECT_ROOT / "models" / "svm" / version
 
 
 def _export_bundle(mode: str, version: str) -> Path:
-    source_dir = PROJECT_ROOT / "models" / "classical_cv" / "flatten_v2" / mode
+    source_dir = PROJECT_ROOT / "models" / "svm" / "_legacy" / (f"stage4_{mode}" if mode == "pilot" else mode)
     source_model = source_dir / "candidate_svm.joblib"
     source_config = source_dir / "candidate_config.json"
     if not source_model.is_file() or not source_config.is_file():

@@ -14,7 +14,7 @@ from .preprocessing import preprocess_for_svm
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_MODEL_DIR = PROJECT_ROOT / "models" / "traditional_ml" / "svm" / "v1"
+DEFAULT_MODEL_DIR = PROJECT_ROOT / "models" / "svm" / "clean_v1" / "classifier_balanced"
 
 
 @dataclass(frozen=True)

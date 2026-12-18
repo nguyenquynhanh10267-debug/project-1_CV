@@ -45,7 +45,7 @@ IMAGE_MANIFEST = METADATA_ROOT / "classification_manifest.csv"
 INTEGRITY_MANIFEST = METADATA_ROOT / "file_integrity.csv"
 CLASS_MAPPING_FILE = METADATA_ROOT / "class_mapping.csv"
 DATASET_METADATA_FILE = METADATA_ROOT / "dataset_metadata.json"
-MODEL_DIR = ROOT / "models" / "classical_cv" / "clean_v1" / "classifier_svm"
+MODEL_DIR = ROOT / "models" / "svm" / "clean_v1" / "classifier_baseline"
 REPORT_DIR = ROOT / "reports" / "stage6b" / "clean_v1" / "classifier_svm"
 
 EXPECTED_COUNTS = {"train": 4755, "val": 802}

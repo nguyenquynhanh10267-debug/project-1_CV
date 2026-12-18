@@ -1,0 +1,14 @@
+{
+  "bootstrap_iterations": 2000,
+  "resampling_unit": "image (355 validation scenes)",
+  "yolo_v2_minus_v1_micro_f1_pp": {
+    "mean_pp": 8.727502061844827,
+    "ci95_low_pp": 6.656322626917491,
+    "ci95_high_pp": 10.890072199059688
+  },
+  "rtdetr_v2_minus_v1_micro_f1_pp": {
+    "mean_pp": -0.5981841134428426,
+    "ci95_low_pp": -2.651122693046005,
+    "ci95_high_pp": 1.4889936823847867
+  }
+}

@@ -439,90 +439,47 @@ All experiments should be conducted under documented hardware and software confi
 
 ## 8. Project Structure
 
-The repository is organized into separate modules to improve maintainability, readability, and scalability.
+The repository follows a standard ML/software project layout separating configuration, data, source code, experiment scripts, models, notebooks, and reports.
 
 ```text
-project_1_CV/
-│
-├── dataset/
-│   ├── raw/
-│   ├── cropped/
-│   ├── split_dataset/
-│   ├── classes.txt
-│   ├── classes_en.txt
-│   ├── classes_vie.txt
-│   └── data.yaml
-│
-├── docs/
-│   ├── ROADMAP.md
-│   ├── DATASET.md
-│   ├── METHODOLOGY.md
-│   ├── ARCHITECTURE.md
-│   ├── EXPERIMENTS.md
-│   ├── RESULTS.md
-│   ├── TESTING.md
-│   └── USAGE.md
-│
-├── examples/
-│
-├── src/
-│   ├── inference/
-│   │
+project 1_CV/
+├── configs/                  # Path configs & YOLO data.yaml
+├── data/                     # Raw, interim, and processed datasets (gitignored)
+├── docs/                     # Project standards & dataset documentation
+├── logs/                     # Execution & migration logs (gitignored)
+├── models/                   # Trained artifacts (classical CV, SVM, YOLO11n)
+├── notebooks/                # EDA, image processing demo, and Colab training
+├── reports/                  # Stage 1-7 evaluation reports & figures
+├── scripts/                  # Reproducible stage & evaluation runners
+│   ├── classical_cv/
+│   ├── maintenance/
+│   └── yolo/
+├── src/                      # Importable Python modules
+│   ├── image_processing.py
 │   ├── traditional_ml/
-│   │   ├── train_svm.py
-│   │   ├── preprocessing.py
-│   │   ├── svm_classifier.py
-│   │   └── detector.py
-│   │
-│   ├── models/
-│   │   ├── train_cnn.py
-│   │   └── train_yolo.py
-│   │
-│   ├── utils/
-│   │   ├── __init__.py
-│   │   ├── crop_dataset.py
-│   │   └── preprocessing.py
-│   │
-│   └── video/
-│
-├── tests/
-│   ├── fixtures/
-│   ├── conftest.py
-│   ├── test_preprocessing.py
-│   ├── test_svm.py
-│   ├── test_cnn.py
-│   ├── test_yolo.py
-│   └── test_video.py
-│
-├── weights/
-│
-├── outputs/
-│
-├── README.md
-├── CONTRIBUTING.md
+│   └── yolo/
+├── archive/                  # Legacy stage 1-3 scripts retained for reference
+├── pyproject.toml
 ├── requirements.txt
+├── README.md
 └── .gitignore
 ```
-
-Note: The structure above represents the planned organization of the project. Some directories and files may be added as development progresses.
 
 ### Main Directories
 
 | Directory | Description |
 |---|---|
-| `dataset/` | Raw and processed datasets, labels, and class mappings |
-| `docs/` | Project documentation |
-| `examples/` | Example images and videos |
-| `src/models/` | Model training scripts |
-| `src/traditional_ml/` | Traditional ML preprocessing, SVM classification, and detection |
-| `src/utils/` | Reusable preprocessing and utility functions |
-| `src/inference/` | Model inference modules |
-| `src/video/` | Video processing modules |
-| `tests/` | Automated tests |
-| `weights/` | Trained model weights |
-| `outputs/` | Generated images, videos, and results |
+| `configs/` | Project paths (`paths.yaml`) and YOLO dataset configuration |
+| `data/` | Immutable raw data, interim features, and clean processed splits |
+| `docs/` | Coding standards, dataset documentation, and stage specifications |
+| `models/` | Trained model weights (`models/yolo/clean_v1/yolo11n/weights/best.pt`, SVM `.joblib`) |
+| `notebooks/` | Jupyter notebooks for EDA and Colab GPU training |
+| `reports/` | Audit, classical CV, and Stage 7 YOLO evaluation reports |
+| `scripts/` | CLI scripts for classical CV experiments, YOLO conversion, and maintenance |
+| `src/` | Core reusable Python modules (`image_processing`, `traditional_ml`, `yolo`) |
+| `archive/` | Historical Stage 1-3 scripts before layout standardization |
 
-Large datasets, trained weights, and generated videos should not be committed directly to GitHub unless necessary. Use `.gitignore`, Git LFS, or external storage when appropriate.
+Large datasets, trained weights, and logs are excluded via `.gitignore`.
 
 ---
 
@@ -593,7 +550,7 @@ python src/traditional_ml/train_svm.py --mode pilot --version v2
 
 The command delegates training to the existing Stage 4 pipeline and exports the
 candidate SVM, class mapping, and preprocessing settings as a versioned bundle
-under `models/traditional_ml/svm/`. A bundle is never overwritten; use a new
+under `models/svm/`. A bundle is never overwritten; use a new
 version for each later training run. To package the already saved Stage 4 pilot
 model into `v1` without training again:
 
@@ -753,18 +710,15 @@ Future improvements:
 
 ## Repository layout
 
-- `configs/`: repository paths and classical computer-vision settings.
+- `configs/`: repository paths and YOLO/classical-CV settings.
 - `data/raw/vietnam_traffic_sign/`: immutable source dataset.
 - `data/interim/`: reproducible audit and classical-CV intermediate results.
-- `data/processed/`: detection, classification, metadata, and flattened features.
-- `models/`: inference-time configuration and model artifacts.
-- `models/traditional_ml/svm/<version>/`: versioned SVM model, class mapping,
-  preprocessing configuration, and metadata.
-- `reports/`: audit, preprocessing, and classical-CV reports.
-- `src/traffic_sign/`: importable project package.
-- `scripts/maintenance/`: safe project maintenance utilities.
-- `archive/`: legacy stage scripts retained for reference.
+- `data/processed/`: detection, classification, metadata, and Colab packages.
+- `models/`: trained model artifacts organized by model family (`models/svm/clean_v1/` and `models/yolo/clean_v1/yolo11n/`).
+- `reports/`: audit, preprocessing, classical-CV, and Stage 7 evaluation reports.
+- `src/`: importable project modules (`image_processing`, `traditional_ml`, `yolo`).
+- `scripts/`: stage runner and maintenance utilities.
+- `archive/`: legacy stage 1-3 scripts retained for reference.
 - `logs/`: local execution and migration logs.
 
-Install the package in editable mode with `pip install -e .` to use the importable
-modules under `src/`.
+Install the package in editable mode with `pip install -e .` to use the importable modules under `src/`.

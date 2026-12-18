@@ -51,12 +51,12 @@ HSV_DIR = ROOT / "reports" / "stage6b" / "clean_v1" / "candidate_generator"
 HSV_THRESHOLDS_FILE = HSV_DIR / "hsv_thresholds.yaml"
 HSV_CONFIG_FILE = HSV_DIR / "candidate_generator_config.json"
 GENERATOR_SOURCE = ROOT / "src" / "image_processing.py"
-BALANCED_MODEL_DIR = ROOT / "models" / "stage6c" / "clean_v1_balanced"
+BALANCED_MODEL_DIR = ROOT / "models" / "svm" / "clean_v1" / "classifier_balanced"
 BALANCED_MODEL_FILE = BALANCED_MODEL_DIR / "svm_model.joblib"
 BALANCED_METADATA_FILE = BALANCED_MODEL_DIR / "metadata.json"
 BALANCED_PREPROCESSING_FILE = BALANCED_MODEL_DIR / "preprocessing_config.json"
 
-MODEL_DIR = ROOT / "models" / "stage6d" / "clean_v1"
+MODEL_DIR = ROOT / "models" / "svm" / "clean_v1" / "background_gate"
 REPORT_DIR = ROOT / "reports" / "stage6d"
 EXPECTED_COUNTS = {
     "train": {"images": 1839, "gt": 4848},
@@ -898,7 +898,7 @@ def save_and_report(
         "",
         "## Artifacts",
         "",
-        "- Model: `models/stage6d/clean_v1/background_gate.joblib`.",
+        "- Model: `models/svm/clean_v1/background_gate/background_gate.joblib`.",
         "- Config/model metadata: `preprocessing_config.json`, `metadata.json`.",
         "- Reports: `candidate_statistics.csv`, `classification_report.csv`, `confusion_matrix.csv`, `validation_metrics.csv`, `detection_retention.csv`, `ground_truth_retention_details.csv`.",
     ]

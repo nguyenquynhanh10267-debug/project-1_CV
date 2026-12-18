@@ -37,7 +37,7 @@ matplotlib.rcParams["font.family"] = ["Arial", "DejaVu Sans"]
 matplotlib.rcParams["axes.unicode_minus"] = False
 
 REPORT_DIR = ROOT / "reports" / "stage6b"
-MODEL_DIR = ROOT / "models" / "stage6b"
+MODEL_DIR = ROOT / "models" / "svm" / "_legacy" / "stage6b_pre_clean"
 INTEGRITY_FILE = REPORT_DIR / "crop_integrity.csv"
 MAPPING_FILE = MODEL_DIR / "class_mapping.json"
 PREPROCESSING_FILE = MODEL_DIR / "preprocessing_config.json"

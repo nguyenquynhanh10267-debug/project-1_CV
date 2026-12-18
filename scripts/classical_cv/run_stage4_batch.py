@@ -49,7 +49,7 @@ REPORT_DIR = ROOT / "reports" / "stage4"
 PILOT_DIR = ROOT / "reports" / "classical_cv" / "flatten_v2" / "pilot"
 DATA_DIR = ROOT / "data" / "processed" / "flatten_v2" / "pilot"
 INTERIM_DIR = ROOT / "data" / "interim" / "classical_cv" / "flatten_v2" / "pilot"
-MODEL_DIR = ROOT / "models" / "classical_cv" / "flatten_v2" / "pilot"
+MODEL_DIR = ROOT / "models" / "svm" / "_legacy" / "stage4_pilot"
 SOURCE_IMAGES = ROOT / "data" / "processed" / "detection" / "images"
 ANNOTATIONS = ROOT / "data" / "processed" / "metadata" / "annotations_fixed.csv"
 CLASS_MAPPING = ROOT / "data" / "processed" / "metadata" / "class_mapping.csv"
@@ -82,7 +82,7 @@ def ensure_inputs() -> None:
         MODEL_DIR / "candidate_svm.joblib",
         MODEL_DIR / "selected_config.json",
         MODEL_DIR / "candidate_config.json",
-        ROOT / "models" / "classical_cv" / "pilot" / "hsv_thresholds.yaml",
+        ROOT / "models" / "svm" / "_legacy" / "pilot" / "hsv_thresholds.yaml",
         ANNOTATIONS,
         CLASS_MAPPING,
     )

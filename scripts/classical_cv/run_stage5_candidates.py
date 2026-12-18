@@ -49,8 +49,8 @@ STAGE4_REPORT = ROOT / "reports" / "stage4"
 STAGE4_PILOT = STAGE4_REPORT / "pilot_batch"
 PILOT_DIR = ROOT / "data" / "processed" / "flatten_v2" / "pilot"
 INTERIM_DIR = ROOT / "data" / "interim" / "classical_cv" / "flatten_v2" / "pilot"
-MODEL_DIR = ROOT / "models" / "classical_cv" / "flatten_v2" / "pilot"
-THRESHOLD_FILE = ROOT / "models" / "classical_cv" / "pilot" / "hsv_thresholds.yaml"
+MODEL_DIR = ROOT / "models" / "svm" / "_legacy" / "stage4_pilot"
+THRESHOLD_FILE = ROOT / "models" / "svm" / "_legacy" / "pilot" / "hsv_thresholds.yaml"
 ANNOTATION_FILE = ROOT / "data" / "processed" / "metadata" / "annotations_fixed.csv"
 IMAGE_ROOT = ROOT / "data" / "processed" / "detection" / "images"
 SEED = 42
@@ -515,7 +515,7 @@ def save_baseline(
         raise AssertionError("Baseline candidate outputs không khớp Stage 4.")
     summary = class_summary(per_image, details)
     summary.update({
-        "threshold_source": "models/classical_cv/pilot/hsv_thresholds.yaml",
+        "threshold_source": "models/svm/_legacy/pilot/hsv_thresholds.yaml",
         "threshold_generated_from_train_images": threshold_source.get("source_images"),
         "threshold_sampled_pixels": {
             color: threshold_source["thresholds"][color].get("sampled_pixels")

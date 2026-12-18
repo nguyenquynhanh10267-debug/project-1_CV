@@ -13,9 +13,9 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_MODEL_DIR = (
     PROJECT_ROOT
     / "models"
-    / "classical_cv"
+    / "svm"
     / "clean_v1"
-    / "classifier_svm"
+    / "classifier_baseline"
 )
 
 

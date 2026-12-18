@@ -1,0 +1,13 @@
+﻿true_class_id,true_name_en,pred_class_id,pred_name_en,count
+18,No Passenger Cars and Trucks,16,Height Limit,7
+4,Intersection,0,Pedestrian Crossing,4
+16,Height Limit,18,No Passenger Cars and Trucks,2
+32,No Right Turn,29,No Motorcycles Allowed,2
+4,Intersection,1,Equal-level Intersection,1
+10,No Stopping and No Parking,8,Bus Stop,1
+22,Uneven Road,43,Low Clearance,1
+28,Trucks and Containers,30,Trucks Only,1
+39,Speed limit (60km/h),41,Speed limit (40km/h),1
+41,Speed limit (40km/h),39,Speed limit (60km/h),1
+46,No Parking,10,No Stopping and No Parking,1
+49,No U-Turn and No Left Turn,16,Height Limit,1

@@ -1,0 +1,2 @@
+﻿configuration,description,images,gt_boxes,predictions,tp,fp,fn,precision_micro,recall_micro,f1_micro,precision_macro,recall_macro,f1_macro,mean_seconds_per_image,fps
+Stage6E_CNN,Candidate Generator + Background Gate + TrafficSignCNN,355,805,1164,204,960,601,0.17525773195876287,0.253416149068323,0.20721178263077705,0.22228837169402668,0.2547212139865316,0.21374092349038973,0.03716115774521211,26.909818226232236

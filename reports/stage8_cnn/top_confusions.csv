@@ -1,0 +1,28 @@
+﻿true_class_id,true_name_en,pred_class_id,pred_name_en,count
+13,Slow Down,48,Level Crossing with Barriers,14
+39,Speed limit (60km/h),41,Speed limit (40km/h),8
+32,No Right Turn,23,No Two or Three-wheeled Vehicles,7
+4,Intersection,0,Pedestrian Crossing,5
+5,Intersection with a non-priority road,50,Danger zone on the right,5
+18,No Passenger Cars and Trucks,16,Height Limit,4
+18,No Passenger Cars and Trucks,41,Speed limit (40km/h),3
+0,Pedestrian Crossing,1,Equal-level Intersection,2
+5,Intersection with a non-priority road,0,Pedestrian Crossing,2
+16,Height Limit,18,No Passenger Cars and Trucks,2
+22,Uneven Road,26,Obstacle on the Road,2
+2,No Entry,46,No Parking,1
+4,Intersection,5,Intersection with a non-priority road,1
+4,Intersection,22,Uneven Road,1
+7,No Left Turn,5,Intersection with a non-priority road,1
+7,No Left Turn,10,No Stopping and No Parking,1
+8,Bus Stop,30,Trucks Only,1
+10,No Stopping and No Parking,8,Bus Stop,1
+13,Slow Down,0,Pedestrian Crossing,1
+28,Trucks and Containers,30,Trucks Only,1
+37,Intersection with T-Junction,13,Slow Down,1
+37,Intersection with T-Junction,22,Uneven Road,1
+37,Intersection with T-Junction,41,Speed limit (40km/h),1
+40,Speed limit (80km/h),39,Speed limit (60km/h),1
+41,Speed limit (40km/h),39,Speed limit (60km/h),1
+46,No Parking,10,No Stopping and No Parking,1
+49,No U-Turn and No Left Turn,32,No Right Turn,1

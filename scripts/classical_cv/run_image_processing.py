@@ -108,7 +108,7 @@ def paths_for(mode: str) -> dict[str, Path]:
         "interim": ROOT / "data" / "interim" / "classical_cv" / "flatten_v2" / mode,
         "figures": ROOT / "reports" / "classical_cv" / "flatten_v2" / mode / "figures",
         "manual_review": ROOT / "reports" / "classical_cv" / "flatten_v2" / mode / "manual_review",
-        "models": ROOT / "models" / "classical_cv" / "flatten_v2" / mode,
+        "models": ROOT / "models" / "svm" / "_legacy" / (f"stage4_{mode}" if mode == "pilot" else mode),
         "status": ROOT / "reports" / "classical_cv" / "flatten_v2" / mode / "run_summary.json",
         "pilot_status": ROOT / "reports" / "classical_cv" / "flatten_v2" / "pilot_status.json",
         "full_status": ROOT / "reports" / "classical_cv" / "flatten_v2" / "full_status.json",
@@ -513,7 +513,7 @@ def classify_regions_batch(
 
 
 def load_hsv_thresholds() -> tuple[dict[str, Any], str]:
-    path = ROOT / "models" / "classical_cv" / "pilot" / "hsv_thresholds.yaml"
+    path = ROOT / "models" / "svm" / "_legacy" / "pilot" / "hsv_thresholds.yaml"
     if path.is_file():
         with path.open(encoding="utf-8") as file:
             config = yaml.safe_load(file) or {}

@@ -1,0 +1,4 @@
+﻿group,total_classes,val_classes_with_gt,resnet18_macro_recall,resnet18_macro_f1
+Very few (<=10 train),7,4,0.8214285714285714,0.8611111111111112
+Few (11-30 train),13,10,0.9,0.8466666666666667
+More (>30 train),32,29,0.9602994633175586,0.9556562359477315

@@ -1,0 +1,2 @@
+﻿configuration,description,images,gt_boxes,predictions,tp,fp,fn,precision_micro,recall_micro,f1_micro,precision_macro,recall_macro,f1_macro,mean_seconds_per_image,fps
+Stage6E_ResNet18,Candidate Generator + Background Gate + ResNet18,355,805,1164,235,929,570,0.20189003436426117,0.2919254658385093,0.23869984763839514,0.2581245718159655,0.2940396516035328,0.23966130052810947,0.053279806760563486,18.768836840830616

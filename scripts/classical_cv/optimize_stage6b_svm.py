@@ -31,7 +31,7 @@ from traditional_ml.preprocessing import preprocess_for_svm
 
 
 REPORT_DIR = ROOT / "reports" / "stage6b"
-MODEL_DIR = ROOT / "models" / "stage6b"
+MODEL_DIR = ROOT / "models" / "svm" / "_legacy" / "stage6b_pre_clean"
 INTEGRITY_FILE = REPORT_DIR / "crop_integrity.csv"
 BASELINE_MODEL = MODEL_DIR / "svm_baseline_model.joblib"
 BASELINE_METADATA = MODEL_DIR / "model_metadata.json"

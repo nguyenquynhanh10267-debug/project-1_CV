@@ -1,0 +1,4 @@
+﻿group,total_classes,val_classes_with_gt,cnn_macro_recall,cnn_macro_f1
+Very few (<=10 train),7,4,0.75,0.75
+Few (11-30 train),13,10,0.8699999999999999,0.8490196078431371
+More (>30 train),32,29,0.9102380598512496,0.9024156822683094

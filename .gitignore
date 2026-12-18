@@ -1,11 +1,23 @@
-dataset/raw/*
-output/stage1/samples_per_class/*
-# migrated-project-layout
-data/
-models/
-logs/
+# Python
 __pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
 
+# IDE
+.vscode/
+
+# Data, models, weights & logs (large artifacts)
+data/
+models/
+logs/
+*.pt
+*.pth
+*.joblib
+*.pkl
+*.zip

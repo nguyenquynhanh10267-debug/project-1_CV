@@ -50,7 +50,7 @@ INTEGRITY_MANIFEST = METADATA_DIR / "file_integrity.csv"
 CLASS_MAPPING_FILE = METADATA_DIR / "class_mapping.csv"
 DATASET_METADATA_FILE = METADATA_DIR / "dataset_metadata.json"
 
-BASELINE_MODEL_DIR = ROOT / "models" / "classical_cv" / "clean_v1" / "classifier_svm"
+BASELINE_MODEL_DIR = ROOT / "models" / "svm" / "clean_v1" / "classifier_baseline"
 BASELINE_REPORT_DIR = ROOT / "reports" / "stage6b" / "clean_v1" / "classifier_svm"
 BASELINE_MODEL_FILE = BASELINE_MODEL_DIR / "svm_model.joblib"
 BASELINE_METADATA_FILE = BASELINE_MODEL_DIR / "metadata.json"
@@ -59,7 +59,7 @@ BASELINE_MAPPING_FILE = BASELINE_MODEL_DIR / "class_mapping.json"
 BASELINE_METRICS_FILE = BASELINE_REPORT_DIR / "classification_metrics.csv"
 
 OUTPUT_DIR = ROOT / "reports" / "stage6c1"
-BALANCED_MODEL_DIR = ROOT / "models" / "stage6c" / "clean_v1_balanced"
+BALANCED_MODEL_DIR = ROOT / "models" / "svm" / "clean_v1" / "classifier_balanced"
 CLASS_IDS = set(range(52))
 EXPECTED_COUNTS = {"train": 4755, "val": 802}
 EXPECTED_VALIDATION_CLASSES = 43

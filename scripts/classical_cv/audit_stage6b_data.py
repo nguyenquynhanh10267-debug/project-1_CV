@@ -27,7 +27,7 @@ EXPECTED_CROP_ROOT = ROOT / "dataset" / "processed" / "classification" / "64"
 MAPPING_FILE = ROOT / "data" / "processed" / "metadata" / "class_mapping.csv"
 STAGE4_CLASS_DISTRIBUTION = ROOT / "reports" / "stage4" / "class_distribution.csv"
 STAGE4_CROP_DISTRIBUTION = ROOT / "reports" / "stage4" / "crop_distribution.csv"
-PILOT_DIR = ROOT / "models" / "classical_cv" / "flatten_v2" / "pilot"
+PILOT_DIR = ROOT / "models" / "svm" / "_legacy" / "stage4_pilot"
 PILOT_SUMMARY = ROOT / "reports" / "classical_cv" / "flatten_v2" / "pilot" / "run_summary.json"
 CANDIDATE_SAMPLES = (
     ROOT / "data" / "interim" / "classical_cv" / "flatten_v2" / "pilot"

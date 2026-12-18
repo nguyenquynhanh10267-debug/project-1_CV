@@ -31,12 +31,12 @@ from image_processing import find_candidates
 
 
 REPORT_DIR = ROOT / "reports" / "stage6b"
-MODEL_DIR = ROOT / "models" / "stage6b"
+MODEL_DIR = ROOT / "models" / "svm" / "_legacy" / "stage6b_pre_clean"
 PILOT_DATA_DIR = ROOT / "data" / "processed" / "flatten_v2" / "pilot"
 VAL_IMAGE_DIR = ROOT / "data" / "processed" / "detection" / "images" / "val"
 ANNOTATIONS_FILE = ROOT / "data" / "processed" / "metadata" / "annotations_fixed.csv"
 CLASS_MAPPING_FILE = ROOT / "data" / "processed" / "metadata" / "class_mapping.csv"
-HSV_FILE = ROOT / "models" / "classical_cv" / "pilot" / "hsv_thresholds.yaml"
+HSV_FILE = ROOT / "models" / "svm" / "_legacy" / "pilot" / "hsv_thresholds.yaml"
 PILOT_SUMMARY = (
     ROOT / "reports" / "classical_cv" / "flatten_v2" / "pilot" / "run_summary.json"
 )
@@ -59,10 +59,10 @@ STAGE6B_SELECTED_MODEL = MODEL_DIR / "svm_selected_model.joblib"
 STAGE6B_CLASSIFIER_MAPPING = MODEL_DIR / "class_mapping.json"
 STAGE6B_PREPROCESSING = MODEL_DIR / "preprocessing_config.json"
 STAGE4_CANDIDATE_MODEL = (
-    ROOT / "models" / "classical_cv" / "flatten_v2" / "pilot" / "candidate_svm.joblib"
+    ROOT / "models" / "svm" / "_legacy" / "stage4_pilot" / "candidate_svm.joblib"
 )
 STAGE4_CANDIDATE_CONFIG = (
-    ROOT / "models" / "classical_cv" / "flatten_v2" / "pilot" / "candidate_config.json"
+    ROOT / "models" / "svm" / "_legacy" / "stage4_pilot" / "candidate_config.json"
 )
 OUTPUT_FILES = {
     "comparison": REPORT_DIR / "detection_comparison.csv",

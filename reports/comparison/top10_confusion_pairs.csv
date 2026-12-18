@@ -1,0 +1,41 @@
+﻿model,gt_class_id,gt_name_vi,pred_class_id,pred_name_vi,count
+YOLO11n (clean_v1),13,Đi chậm,6,Chỗ ngoặt nguy hiểm vòng bên trái,21
+YOLO11n (clean_v1),41,Giới hạn tốc độ (40km/h),39,Giới hạn tốc độ (60km/h),8
+YOLO11n (clean_v1),46,Cấm đỗ xe,10,Cấm dừng và đỗ xe,7
+YOLO11n (clean_v1),4,Giao nhau với đường đồng cấp,0,Đường người đi bộ cắt ngang,5
+YOLO11n (clean_v1),41,Giới hạn tốc độ (40km/h),32,Cấm rẽ phải,5
+YOLO11n (clean_v1),40,Giới hạn tốc độ (80km/h),39,Giới hạn tốc độ (60km/h),5
+YOLO11n (clean_v1),32,Cấm rẽ phải,10,Cấm dừng và đỗ xe,5
+YOLO11n (clean_v1),7,Cấm rẽ trái,32,Cấm rẽ phải,3
+YOLO11n (clean_v1),18,Cấm ô tô khách và ô tô tải,16,Giới hạn chiều cao,3
+YOLO11n (clean_v1),32,Cấm rẽ phải,17,Cấm quay đầu,3
+YOLO11n (clean_v2_aug),4,Giao nhau với đường đồng cấp,0,Đường người đi bộ cắt ngang,7
+YOLO11n (clean_v2_aug),4,Giao nhau với đường đồng cấp,5,Giao nhau với đường không ưu tiên,2
+YOLO11n (clean_v2_aug),7,Cấm rẽ trái,32,Cấm rẽ phải,1
+YOLO11n (clean_v2_aug),7,Cấm rẽ trái,17,Cấm quay đầu,1
+YOLO11n (clean_v2_aug),5,Giao nhau với đường không ưu tiên,27,Trẻ em,1
+YOLO11n (clean_v2_aug),28,Xe tải và xe công*,30,Chỉ dành cho xe tải*,1
+YOLO11n (clean_v2_aug),0,Đường người đi bộ cắt ngang,5,Giao nhau với đường không ưu tiên,1
+YOLO11n (clean_v2_aug),41,Giới hạn tốc độ (40km/h),40,Giới hạn tốc độ (80km/h),1
+YOLO11n (clean_v2_aug),10,Cấm dừng và đỗ xe,8,Bến xe buýt,1
+YOLO11n (clean_v2_aug),13,Đi chậm,6,Chỗ ngoặt nguy hiểm vòng bên trái,1
+RT-DETR-L (clean_v1),13,Đi chậm,48,Giao nhau với đường sắt có rào chắn,20
+RT-DETR-L (clean_v1),32,Cấm rẽ phải,7,Cấm rẽ trái,13
+RT-DETR-L (clean_v1),39,Giới hạn tốc độ (60km/h),41,Giới hạn tốc độ (40km/h),9
+RT-DETR-L (clean_v1),13,Đi chậm,6,Chỗ ngoặt nguy hiểm vòng bên trái,9
+RT-DETR-L (clean_v1),41,Giới hạn tốc độ (40km/h),39,Giới hạn tốc độ (60km/h),8
+RT-DETR-L (clean_v1),46,Cấm đỗ xe,10,Cấm dừng và đỗ xe,8
+RT-DETR-L (clean_v1),4,Giao nhau với đường đồng cấp,0,Đường người đi bộ cắt ngang,7
+RT-DETR-L (clean_v1),32,Cấm rẽ phải,35,Cấm rẽ trái và phải,6
+RT-DETR-L (clean_v1),14,Cấm xe tải,34,Cấm xe sơ-mi rơ-moóc,5
+RT-DETR-L (clean_v1),14,Cấm xe tải,35,Cấm rẽ trái và phải,4
+RT-DETR-L (clean_v2_aug),32,Cấm rẽ phải,7,Cấm rẽ trái,16
+RT-DETR-L (clean_v2_aug),18,Cấm ô tô khách và ô tô tải,16,Giới hạn chiều cao,13
+RT-DETR-L (clean_v2_aug),4,Giao nhau với đường đồng cấp,0,Đường người đi bộ cắt ngang,7
+RT-DETR-L (clean_v2_aug),22,Gồ giảm tốc phía trước,43,Chiều cao tĩnh không thực tế,7
+RT-DETR-L (clean_v2_aug),4,Giao nhau với đường đồng cấp,1,Đường giao nhau (ngã ba bên phải),6
+RT-DETR-L (clean_v2_aug),32,Cấm rẽ phải,35,Cấm rẽ trái và phải,6
+RT-DETR-L (clean_v2_aug),7,Cấm rẽ trái,32,Cấm rẽ phải,5
+RT-DETR-L (clean_v2_aug),4,Giao nhau với đường đồng cấp,5,Giao nhau với đường không ưu tiên,5
+RT-DETR-L (clean_v2_aug),41,Giới hạn tốc độ (40km/h),39,Giới hạn tốc độ (60km/h),4
+RT-DETR-L (clean_v2_aug),41,Giới hạn tốc độ (40km/h),32,Cấm rẽ phải,4
